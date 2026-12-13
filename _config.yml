@@ -1,0 +1,6 @@
+title: "아침편집실"
+description: "국내와 세계의 주요 뉴스를 날짜별로 보는 한국어 브리핑"
+encoding: utf-8
+exclude:
+  - README.md
+  - LICENSE

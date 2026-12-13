@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"dates":[{%- assign files = site.static_files | where: "extname", ".json" | sort: "name" | reverse -%}{%- assign separator = "" -%}{%- for file in files -%}{%- if file.path contains "/editions/" -%}{{ separator }}{{ file.basename | jsonify }}{%- assign separator = "," -%}{%- endif -%}{%- endfor -%}]}

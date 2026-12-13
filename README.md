@@ -1,2 +1,11 @@
-# morning-news
-아침편집실 — 국내·세계 주요 뉴스의 날짜별 공개 아카이브
+# 아침편집실
+평일에 발행되는 국내·세계 뉴스 브리핑의 날짜별 공개 아카이브입니다. 공개 기사 링크와 자체 요약만 저장합니다.
+
+## GitHub Pages
+공개 저장소의 **Settings → Pages → Build and deployment**에서 **Deploy from a branch → main → /(root)**를 선택합니다. 이 사이트의 `archive.json`은 GitHub Pages의 Jekyll이 `editions/*.json` 파일을 찾아 날짜 목록을 만듭니다. **.nojekyll을 추가하지 마세요.**
+GitHub Pages가 생성한 사이트 주소가 공개 주소입니다. 브리핑은 한국시간 기준입니다.
+
+## 발행 데이터
+`editions/YYYY-MM-DD.json`에 UTF-8 JSON 한 파일을 추가합니다. 파일명과 `date`는 발행일입니다. `from`/`to`는 취재 범위입니다. 이 파일만 갱신하면 변경 사항이 다음 Pages 빌드에 반영됩니다. 예시 구조:
+`{"date":"2026-12-14","from":"2026-12-11","to":"2026-12-13","domestic":[],"world":[]}`
+각 배열에는 중요도순으로 검증된 뉴스 최대 10건을 넣습니다. 각 항목: `{"title":"기사 제목","summary":"독자적인 한국어 요약","category":"경제","source":"출처명","url":"https://원문링크"}`. 개인정보, 메일/채팅 내용, 원문 복제, 비공개 원본과 인증 정보는 저장하지 않습니다.
