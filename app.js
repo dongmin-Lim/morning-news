@@ -14,6 +14,26 @@ async function json(path){const response=await fetch(path,{cache:'no-cache'});if
 function fragment(){const p=new URLSearchParams(location.hash.slice(1));return [p.get('date'),p.get('scope')];}
 function readLocation(){const [d,s]=fragment();if(days.length){date.value=days.includes(d)?d:days[0];scope=Object.hasOwn(section,s)?s:'domestic';}}
 function updateLocation(){const p=new URLSearchParams({date:date.value,scope});history.replaceState(null,'','#'+p.toString());}
+function appendImage(body,media){
+  if(!media||['url','alt','caption','credit','license','sourceUrl','licenseUrl'].some(k=>typeof media[k]!=='string'||!media[k].trim()))return;
+  try{
+    const u=new URL(media.url),s=new URL(media.sourceUrl),l=new URL(media.licenseUrl);
+    if([u,s,l].some(x=>x.protocol!=='https:'||x.username||x.password))return;
+    if(!['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname)||!u.pathname.startsWith('/wikipedia/commons/')||!/[.](?:jpe?g|png|webp)$/i.test(u.pathname)||u.search)return;
+    if(s.hostname!=='commons.wikimedia.org'||!decodeURIComponent(s.pathname).startsWith('/wiki/File:'))return;
+    if(l.hostname!=='creativecommons.org'||!/^\/(licenses\/(by|by-sa)\/[1-4][.][05]|publicdomain\/zero\/1[.]0)\//.test(l.pathname))return;
+    const figure=add(body,'figure','','story-image');
+    const img=add(figure,'img','');
+    img.alt=media.alt;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+    if(Number.isInteger(media.width)&&Number.isInteger(media.height)&&media.width>0&&media.height>0){img.width=media.width;img.height=media.height;}
+    img.addEventListener('error',()=>{figure.hidden=true;});
+    const caption=add(figure,'figcaption',media.caption);
+    const credits=add(caption,'span','','image-credit');
+    const source=add(credits,'a',media.credit+' · Wikimedia Commons');source.href=s.href;source.target='_blank';source.rel='noopener noreferrer';
+    const license=add(credits,'a',media.license);license.href=l.href;license.target='_blank';license.rel='noopener noreferrer';
+    img.src=u.href;
+  }catch{/* A missing or malformed image never blocks the story. */}
+}
 function appendDetails(storyText,story){
   const parts=Array.isArray(story.detail)?story.detail.filter(s=>typeof s==='string'&&s.trim()).slice(0,3):[];
   if(!parts.length)return;
@@ -22,6 +42,7 @@ function appendDetails(storyText,story){
   add(toggle,'span','상세 요약 펼치기','show-detail');
   add(toggle,'span','상세 요약 접기','hide-detail');
   const body=add(panel,'div','','story-detail-body');
+  appendImage(body,story.image);
   for(const part of parts)add(body,'p',part);
   const references=Array.isArray(story.detailSources)?story.detailSources.filter(r=>r&&typeof r.name==='string'&&external(r.url)).slice(0,3):[];
   if(references.length){
