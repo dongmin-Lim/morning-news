@@ -8,70 +8,140 @@
       "summary": "헌법재판소가 11일 주심 재판관을 지정했고, 14일 첫 전체회의에서 심리 절차를 논의할 예정이에요. 대법원장 탄핵심판은 헌정사상 처음입니다.",
       "category": "정치·사법",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212037700004"
+      "url": "https://www.yna.co.kr/view/AKR20261212037700004",
+      "detail": [
+        "국회가 탄핵소추안을 의결한 건 10일입니다. 헌재는 이튿날 주심을 배정하고 조 대법원장 측에 답변서 제출을 요청했어요.",
+        "14일 회의의 안건은 전담 연구팀 구성과 향후 심리 절차입니다. 회의가 열리는 것과 본안 결론이 나오는 것은 별개예요."
+      ],
+      "detailSources": [
+        {
+          "name": "헌재 심리 진행 상황 · 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261213030800004"
+        }
+      ]
     },
     {
       "title": "미 무역대표, 한국차 중국산 부품 공개 비판",
       "summary": "미 무역대표가 한국산 자동차에 쓰이는 중국산 부품을 문제 삼았어요. 새 관세가 확정된 건 아니지만, 대미 수출 차량의 원산지 요건이 강화될지가 관건이에요.",
       "category": "자동차·통상",
       "source": "SBS",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890549"
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890549",
+      "detail": [
+        "제이미슨 그리어 미 무역대표는 기고문에서 한국 자동차 기업의 중국산 부품 조달을 미국의 대중국 통상 정책과 연결해 비판했어요. 업계는 미국이 이를 계기로 원산지 기준을 손볼 가능성을 주시하고 있습니다.",
+        "대표 개인의 기고와 실제 관세·원산지 규정 변경은 구분해야 해요. 지금 확인할 건 후속 공식 발표의 대상 부품, 적용 기준과 시행 시점입니다."
+      ]
     },
     {
       "title": "코스피 5.36% 급락, 5,064.32 마감",
       "summary": "11일 코스피가 286.77포인트 떨어졌고 코스닥도 3.53% 내렸어요. 미국 AI 투자 자금 조달 우려가 국내 반도체주에도 번졌습니다.",
       "category": "증시",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211125051008"
+      "url": "https://www.yna.co.kr/view/AKR20261211125051008",
+      "detail": [
+        "같은 날 코스닥은 707.88로 끝났고, 서울 외환시장의 원·달러 환율은 주간 거래에서 1,327.7원에 마감했어요. 주식이 내리고 달러 가격은 오른 날이었어요.",
+        "국내 반도체 대형주에 외국인 매도가 집중됐습니다. AI 투자 자금 조달 불안이 이어지는지와 외국인 매매 흐름이 다음 거래일의 관전 포인트예요."
+      ],
+      "detailSources": [
+        {
+          "name": "원·달러 환율 · 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211132100002"
+        }
+      ]
     },
     {
       "title": "정부, 내년 825조 원 예산 조기 집행 방침",
       "summary": "대통령 비서실장은 13일 소비와 지역 상권을 살리기 위해 2027년 예산 집행을 1분기와 상반기로 최대한 앞당기겠다고 밝혔어요.",
       "category": "경제",
       "source": "연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449328"
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449328",
+      "detail": [
+        "청와대는 내수 회복을 위해 지역 상권 지원과 소비 할인, 관광, 건설 관련 사업의 집행 속도를 높이겠다는 방침을 내놨어요.",
+        "내년 수도권 건설형 공적주택 7만 가구 착공 계획도 언급됐어요. 예산을 앞당겨 쓰겠다는 계획이지, 825조 원 전부가 상반기에 집행된다는 뜻은 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "소비·공공주택 계획 · SBS Biz",
+          "url": "https://biz.sbs.co.kr/amp/article/20000352423"
+        }
+      ]
     },
     {
       "title": "삼성·SK하이닉스 HBM 점유율 격차 9%p로",
       "summary": "카운터포인트의 3분기 매출 추정에서 SK하이닉스는 44%, 삼성전자는 35%였어요. AI 가속기용 메모리에서 두 회사 격차가 1년 전 33%p보다 좁아졌습니다.",
       "category": "테크",
       "source": "카운터포인트리서치",
-      "url": "https://counterpointresearch.com/en/insights/hbm-share-q3-2026"
+      "url": "https://counterpointresearch.com/en/insights/hbm-share-q3-2026",
+      "detail": [
+        "같은 조사에서 1년 전 점유율은 SK하이닉스 56%, 삼성전자 23%였어요. 이번 3분기에는 마이크론이 21%로 두 회사에 이어 3위를 기록했습니다.",
+        "HBM은 AI 가속기에 데이터를 빠르게 공급하는 메모리예요. 이 수치는 제품 판매량이 아닌 매출 추정치라, 대당 가격이나 제품 구성이 바뀌어도 점유율이 달라질 수 있어요."
+      ]
     },
     {
       "title": "샵풀무원 고객 약 57만 명 정보 유출",
       "summary": "풀무원이 12일 온라인몰 고객 정보 유출을 알렸어요. 공동현관 출입 정보까지 포함돼, 해당 정보를 배송 요청에 적었다면 공지를 확인하고 변경할 수 있는지 알아보는 게 좋아요.",
       "category": "개인정보",
       "source": "SBS",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926"
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926",
+      "detail": [
+        "샵풀무원은 12일 홈페이지와 고객 문자로 유출 사실을 알렸어요. 연락처와 주소, 암호화된 비밀번호가 유출 항목에 포함됐고 배송 요청 과정에서 남긴 현관 출입 정보도 영향을 받았어요.",
+        "내 정보가 포함됐는지는 공식 안내에서 확인하세요. 같은 비밀번호를 다른 곳에서도 썼다면 바꾸고, 공동현관 정보가 노출된 경우 관리 주체와 변경 여부를 상의하는 게 좋습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "샵풀무원 공식 유출 안내",
+          "url": "https://shop.pulmuone.co.kr/customer/notices/view?notice=397"
+        }
+      ]
     },
     {
       "title": "현대차·기아, 인도에서 처음으로 연 90만 대 돌파",
       "summary": "인도자동차공업협회 집계에서 두 회사의 1~11월 판매가 90만245대였어요. 12월을 남기고도 역대 연간 판매 기록을 넘겼습니다.",
       "category": "자동차",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211175400003"
+      "url": "https://www.yna.co.kr/view/AKR20261211175400003",
+      "detail": [
+        "올해 1~11월 두 회사가 인도에서 가장 많이 판매한 모델은 현대차 크레타로, 전기차 모델을 합해 약 17만5천 대였어요. 베뉴와 기아 셀토스가 뒤를 이었습니다.",
+        "90만 대는 인도 현지 시장의 두 회사 합산 판매입니다. 한국에서 인도로 수출한 대수나 현대차 단일 브랜드의 실적을 뜻하지 않아요."
+      ]
     },
     {
       "title": "외국인 원화계좌 없는 국내 주식 결제 시험",
       "summary": "재정경제부가 해외 투자자가 국내 원화계좌를 따로 열지 않고 환전·결제할 수 있는지 실거래로 점검하기로 했어요. 외국인 투자 절차가 간소화됐다는 확정 발표는 아직 아니에요.",
       "category": "금융",
       "source": "연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449327"
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449327",
+      "detail": [
+        "재정경제부는 11일 열린 해외 투자자 협의에서 환전과 주식 결제를 실제로 해보며 불편이 없는지 점검하겠다고 했어요. 해외 투자자가 한국 시장에 들어올 때 거치는 결제 절차를 줄이는 게 목적입니다.",
+        "이번 발표는 시험 계획입니다. 대상 투자자나 계좌 개설 방식이 모든 거래에서 당장 바뀐 건 아니고, 실제 결제 검증 결과와 후속 안내를 봐야 해요."
+      ],
+      "detailSources": [
+        {
+          "name": "재정경제부 보도자료",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793481&pWise=mMain&pWiseMain=L5"
+        }
+      ]
     },
     {
       "title": "차량용 승강기만 있는 지하주차장, 전기차 충전기 제한 추진",
       "summary": "기후에너지환경부가 소방 접근이 어려운 지하주차장의 충전기 설치를 제한하는 안을 냈어요. 모든 지하주차장이 대상은 아니며, 심의와 후속 고시가 남아 있어요.",
       "category": "전기차",
       "source": "기후에너지환경부",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793479"
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793479",
+      "detail": [
+        "대상은 차량 진출입 경사로 없이 자동차용 승강기로만 지상에 연결되는 지하주차장입니다. 화재 때 소방 접근이 어려운 구조를 따로 보겠다는 취지예요.",
+        "14일 기술기준위원회 심의 뒤 개정 절차가 이어질 예정이에요. 전국 지하주차장 일반에 대한 금지나 기존 충전기를 일괄 철거한다는 발표는 아닙니다."
+      ]
     },
     {
       "title": "대한항공·아시아나 통합 앞두고 일부 온라인 서비스 중단 예고",
       "summary": "17일 통합을 앞두고 마일리지 항공권 예매와 일부 환불 기능이 시간대별로 제한돼요. 체크인은 이용할 수 있습니다.",
       "category": "항공",
       "source": "대한항공 공지",
-      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service"
+      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service",
+      "detail": [
+        "대한항공은 통합 작업을 위해 17일 자정부터 18일 오후 2시까지 보너스 항공권 예매·마일리지 좌석 승급 등의 일부 기능이 제한된다고 안내했어요. 회원 정보·환불 관련 기능은 항목별 시간이 달라요.",
+        "공식 공지상 예약 조회와 체크인은 중단되지 않습니다. 실제 재개 시간은 작업 상황에 따라 바뀔 수 있으니 마일리지 사용이나 변경이 필요하면 해당 항목의 시간을 확인하세요."
+      ]
     }
   ],
   "world": [
@@ -80,70 +150,140 @@
       "summary": "트럼프 대통령은 푸틴 대통령이 연말연시와 정교회 성탄절에 일시 휴전을 받아들였다고 밝혔고, 젤렌스키 대통령은 대규모 포로 교환 합의를 확인했어요. 휴전의 구체적 일정과 이행은 아직 확인되지 않았어요.",
       "category": "외교",
       "source": "AP",
-      "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"
+      "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df",
+      "detail": [
+        "트럼프가 설명한 건 연말연시와 정교회 성탄절을 각각 전후한 단기 휴전입니다. 양측이 얘기한 포로 교환은 전투 중단과는 별도로 진행되는 인도적 사안이에요.",
+        "핵심은 양측이 휴전 범위와 조건을 같은 방식으로 확인하고 실제로 지키는지입니다. 짧은 휴전 합의가 영토나 안전보장 문제까지 해결한 건 아니에요."
+      ],
+      "detailSources": [
+        {
+          "name": "휴전·포로 교환 발표 · CBS",
+          "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+        }
+      ]
     },
     {
       "title": "시진핑, 마이애미 G20 참석차 출국",
       "summary": "중국 외교부는 시진핑 주석이 13일 베이징을 출발했다고 밝혔어요. 이번 회의에서 미·중 무역휴전 연장 여부가 주목되지만, 아직 새 합의는 발표되지 않았어요.",
       "category": "국제경제",
       "source": "중국 외교부",
-      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261213_12078901.html"
+      "url": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202612/t20261213_12078901.html",
+      "detail": [
+        "중국 외교부는 왕이 외교부장과 허리펑 부총리가 시진핑 주석을 수행한다고 밝혔어요. 미국 측은 정상회의 마지막 날인 현지시간 15일 양국 정상의 별도 만찬을 예고했어요.",
+        "만찬 일정이 잡힌 것과 기존 무역휴전이 연장되는 일은 달라요. 추가 관세 완화나 기술 제한 변경 여부는 회동 뒤 공식 발표가 나와야 알 수 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "미·중 회동 전망 · AP",
+          "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"
+        }
+      ]
     },
     {
       "title": "미국, 임시예산안 서명으로 셧다운 피해",
       "summary": "트럼프 대통령이 12일 현지시간 임시예산안에 서명했어요. 연방기관 대부분의 운영 재원이 내년 3월 19일까지 확보됐지만 본예산 협상은 남았습니다.",
       "category": "경제",
       "source": "AP",
-      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+      "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03",
+      "detail": [
+        "의회가 처리한 이번 법안은 연방기관 대부분이 당장 문을 닫지 않도록 임시로 재원을 잇는 조치예요. 기한이 2027년 3월 19일로 넘어갔습니다.",
+        "기한을 미룬 만큼 의회는 남은 연간 세출안을 처리하거나 또 다른 임시법안을 마련해야 해요. 이번 서명으로 회계연도 예산 전체가 확정된 것은 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "임시예산안 조항 · 미 상원 세출위원회",
+          "url": "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf"
+        }
+      ]
     },
     {
       "title": "캐나다·인도, 포괄적 경제협정 협상 타결",
       "summary": "양국이 12일 협상 타결을 발표했어요. 캐나다 정부는 협정이 완전히 이행되면 양국 교역의 95% 이상에서 관세 또는 비관세 장벽이 낮아지거나 사라진다고 밝혔습니다.",
       "category": "무역",
       "source": "캐나다 총리실",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security",
+      "detail": [
+        "캐나다 총리실에 따르면 이번 협정은 상품에 붙는 관세뿐 아니라 통관·규정 등 관세 외 장벽도 낮추는 걸 목표로 합니다. 95%는 협정을 모두 이행했을 때 적용되는 양국 교역 범위예요.",
+        "협상 타결을 발표한 시점에 개별 품목의 관세가 곧바로 내려가는 것은 아니에요. 실제 기업이 혜택을 받는 시점은 발효와 품목별 일정에 달려 있습니다."
+      ]
     },
     {
       "title": "브렌트유 6% 하락, 배럴당 84.77달러",
       "summary": "11일 현지시간 브렌트유가 84.77달러, 미국 WTI가 77.20달러에 마감했어요. 이란 관련 긴장 완화 기대와 경기 둔화 우려가 겹쳤지만 공급 정상화가 확인된 건 아니에요.",
       "category": "에너지",
       "source": "로이터",
-      "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+      "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+      "detail": [
+        "브렌트유는 전일보다 배럴당 5.41달러, WTI는 4.71달러 하락했어요. 두 수치 모두 11일 거래의 선물 결제 가격으로, 한 주 전체 하락률이나 현물 가격과는 달라요.",
+        "중동의 공급 차질 위험을 시장이 낮게 보기 시작한 점이 가격을 끌어내렸다는 보도가 나왔어요. 다른 공급 차질이나 재고 변화가 생기면 방향이 바뀔 수 있어요."
+      ]
     },
     {
       "title": "나스닥100에 앤트로픽·GM 편입, 코어위브 제외",
       "summary": "나스닥이 지수의 정기 변경 명단을 발표했어요. 새 구성은 21일 미국 증시 개장 전에 반영돼, 나스닥100을 추종하는 ETF의 보유 종목도 달라져요.",
       "category": "테크·증시",
       "source": "나스닥",
-      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+      "detail": [
+        "앤트로픽과 GM 외에 힐튼, 킴벌리클라크, 메드라인도 새로 들어갑니다. 나스닥은 앤트로픽에는 별도로 예고했던 조기 편입 규칙을 적용했다고 밝혔어요.",
+        "나스닥100의 구성 조정이라 코어위브가 거래소에서 상장 폐지되는 것은 아닙니다. 지수를 따라가는 펀드가 새 기준에 맞춰 보유 종목과 비중을 조정하게 돼요."
+      ]
     },
     {
       "title": "폭스바겐, 차세대 차량용 칩 공동 개발",
       "summary": "폭스바겐은 독일 드레스덴을 반도체 연구 거점으로 삼고 협력사와 운전자 보조·인포테인먼트용 칩을 개발하겠다고 발표했어요. 첫 차량 적용 목표는 2030년대 전반이에요.",
       "category": "자동차·테크",
       "source": "폭스바겐 그룹",
-      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911"
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+      "detail": [
+        "계획된 칩 제품군은 ‘람다 51°’입니다. 폭스바겐은 여러 브랜드에서 재사용할 수 있게 주행 보조, 차량 내 화면·오디오, 통신과 AI에 필요한 부품을 공동 설계하려고 해요.",
+        "드레스덴 거점은 연구·개발 계획의 일부입니다. 발표는 칩을 설계하겠다는 것으로, 폭스바겐이 드레스덴에서 직접 칩을 양산한다는 뜻은 아니에요."
+      ]
     },
     {
       "title": "벨기에 총리, 예산 합의 실패로 사임",
       "summary": "5당 연정이 내년도 예산에 합의하지 못하자 바르트 더베버 총리가 12일 사임했고 국왕이 이를 수리했어요. 현 정부는 당분간 과도 체제로 업무를 맡습니다.",
       "category": "유럽 정치",
       "source": "AP",
-      "url": "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684"
+      "url": "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684",
+      "detail": [
+        "더베버 총리는 내년에 필요한 재정 절감 방안을 놓고 연정 내부의 합의를 이끌어내지 못했어요. 벨기에 왕실은 총리 사임을 수리하면서 현 정부에 일상 업무를 계속 맡겼습니다.",
+        "과도 체제가 된 뒤에도 기본적인 정부 업무는 이어져요. 새 정부를 꾸리는 협상과 합의가 나지 않은 예산 문제는 남아 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "벨기에 왕실 발표 보도 · 로이터",
+          "url": "https://www.fidelity.com/news/article/default/202612120913RTRSNEWSCOMBINED_KBN3XH0DD-OUSWD_1"
+        }
+      ]
     },
     {
       "title": "세르비아 베오그라드 인근 공장 폭발로 주민 대피",
       "summary": "베오그라드 인근 바리치에서 공장 폭발이 발생해 주민이 대피했어요. 당국이 현장 대응과 원인 조사를 진행 중이에요.",
       "category": "사회",
       "source": "AP",
-      "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+      "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+      "detail": [
+        "폭발로 공장 인근 주택가가 피해를 봤고 주민은 대피했어요. AP는 13일 일부 주민이 돌아와 집의 피해를 확인했다고 보도했습니다.",
+        "귀가한 주민이 있다고 해서 모든 구역의 안전이 확인된 건 아니에요. 복구 지원과 현장 안전 점검, 공식 조사 결과를 구분해서 볼 필요가 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "주민 귀가와 피해 상황 · AP",
+          "url": "https://apnews.com/article/84ae6db9c077df59a057be3fa50ea59e"
+        }
+      ]
     },
     {
       "title": "독일 전역에서 AfD 반대 집회",
       "summary": "극우 성향 독일대안당(AfD)이 작센안할트주 정부 수반을 차지한 뒤 12일 베를린과 함부르크 등에서 수만 명이 항의했어요. AfD와 협력하지 않던 정당들의 관행을 두고 논쟁이 이어지고 있습니다.",
       "category": "유럽 정치",
       "source": "알자지라",
-      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "detail": [
+        "작센안할트 주의회에서 AfD의 울리히 지그문트가 주정부 수반으로 선출된 뒤 항의가 확산됐어요. 주말 집회는 수도 베를린뿐 아니라 여러 도시에서 열렸습니다.",
+        "이번에 바뀐 건 한 주의 정부이지 독일 연방정부가 아닙니다. 다른 정당들이 AfD와 어떤 관계를 설정할지가 전국 정치로 번진 쟁점이에요."
+      ]
     }
   ]
 }
