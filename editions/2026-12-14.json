@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-14",
+  "from": "2026-12-11",
+  "to": "2026-12-13",
+  "domestic": [
+    {
+      "title": "조희대 대법원장 탄핵심판 본격화",
+      "summary": "헌법재판소가 11일 주심 재판관을 지정했고, 14일 첫 전체회의에서 심리 절차를 논의할 예정이에요. 대법원장 탄핵심판은 헌정사상 처음입니다.",
+      "category": "정치·사법",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212037700004"
+    },
+    {
+      "title": "미 무역대표, 한국차 중국산 부품 공개 비판",
+      "summary": "미 무역대표가 한국산 자동차에 쓰이는 중국산 부품을 문제 삼았어요. 새 관세가 확정된 건 아니지만, 대미 수출 차량의 원산지 요건이 강화될지가 관건이에요.",
+      "category": "자동차·통상",
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890549"
+    },
+    {
+      "title": "코스피 5.36% 급락, 5,064.32 마감",
+      "summary": "11일 코스피가 286.77포인트 떨어졌고 코스닥도 3.53% 내렸어요. 미국 AI 투자 자금 조달 우려가 국내 반도체주에도 번졌습니다.",
+      "category": "증시",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211125051008"
+    },
+    {
+      "title": "정부, 내년 825조 원 예산 조기 집행 방침",
+      "summary": "대통령 비서실장은 13일 소비와 지역 상권을 살리기 위해 2027년 예산 집행을 1분기와 상반기로 최대한 앞당기겠다고 밝혔어요.",
+      "category": "경제",
+      "source": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449328"
+    },
+    {
+      "title": "삼성·SK하이닉스 HBM 점유율 격차 9%p로",
+      "summary": "카운터포인트의 3분기 매출 추정에서 SK하이닉스는 44%, 삼성전자는 35%였어요. AI 가속기용 메모리에서 두 회사 격차가 1년 전 33%p보다 좁아졌습니다.",
+      "category": "테크",
+      "source": "카운터포인트리서치",
+      "url": "https://counterpointresearch.com/en/insights/hbm-share-q3-2026"
+    },
+    {
+      "title": "샵풀무원 고객 약 57만 명 정보 유출",
+      "summary": "풀무원이 12일 온라인몰 고객 정보 유출을 알렸어요. 공동현관 출입 정보까지 포함돼, 해당 정보를 배송 요청에 적었다면 공지를 확인하고 변경할 수 있는지 알아보는 게 좋아요.",
+      "category": "개인정보",
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926"
+    },
+    {
+      "title": "현대차·기아, 인도에서 처음으로 연 90만 대 돌파",
+      "summary": "인도자동차공업협회 집계에서 두 회사의 1~11월 판매가 90만245대였어요. 12월을 남기고도 역대 연간 판매 기록을 넘겼습니다.",
+      "category": "자동차",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211175400003"
+    },
+    {
+      "title": "외국인 원화계좌 없는 국내 주식 결제 시험",
+      "summary": "재정경제부가 해외 투자자가 국내 원화계좌를 따로 열지 않고 환전·결제할 수 있는지 실거래로 점검하기로 했어요. 외국인 투자 절차가 간소화됐다는 확정 발표는 아직 아니에요.",
+      "category": "금융",
+      "source": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449327"
+    },
+    {
+      "title": "차량용 승강기만 있는 지하주차장, 전기차 충전기 제한 추진",
+      "summary": "기후에너지환경부가 소방 접근이 어려운 지하주차장의 충전기 설치를 제한하는 안을 냈어요. 모든 지하주차장이 대상은 아니며, 심의와 후속 고시가 남아 있어요.",
+      "category": "전기차",
+      "source": "기후에너지환경부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793479"
+    },
+    {
+      "title": "대한항공·아시아나 통합 앞두고 일부 온라인 서비스 중단 예고",
+      "summary": "17일 통합을 앞두고 마일리지 항공권 예매와 일부 환불 기능이 시간대별로 제한돼요. 체크인은 이용할 수 있습니다.",
+      "category": "항공",
+      "source": "대한항공 공지",
+      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service"
+    }
+  ],
+  "world": [
+    {
+      "title": "우크라이나 연말 휴전·포로 교환 논의 진전",
+      "summary": "트럼프 대통령은 푸틴 대통령이 연말연시와 정교회 성탄절에 일시 휴전을 받아들였다고 밝혔고, 젤렌스키 대통령은 대규모 포로 교환 합의를 확인했어요. 휴전의 구체적 일정과 이행은 아직 확인되지 않았어요.",
+      "category": "외교",
+      "source": "AP",
+      "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"
+    },
+    {
+      "title": "시진핑, 마이애미 G20 참석차 출국",
+      "summary": "중국 외교부는 시진핑 주석이 13일 베이징을 출발했다고 밝혔어요. 이번 회의에서 미·중 무역휴전 연장 여부가 주목되지만, 아직 새 합의는 발표되지 않았어요.",
+      "category": "국제경제",
+      "source": "중국 외교부",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261213_12078901.html"
+    },
+    {
+      "title": "미국, 임시예산안 서명으로 셧다운 피해",
+      "summary": "트럼프 대통령이 12일 현지시간 임시예산안에 서명했어요. 연방기관 대부분의 운영 재원이 내년 3월 19일까지 확보됐지만 본예산 협상은 남았습니다.",
+      "category": "경제",
+      "source": "AP",
+      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+    },
+    {
+      "title": "캐나다·인도, 포괄적 경제협정 협상 타결",
+      "summary": "양국이 12일 협상 타결을 발표했어요. 캐나다 정부는 협정이 완전히 이행되면 양국 교역의 95% 이상에서 관세 또는 비관세 장벽이 낮아지거나 사라진다고 밝혔습니다.",
+      "category": "무역",
+      "source": "캐나다 총리실",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+    },
+    {
+      "title": "브렌트유 6% 하락, 배럴당 84.77달러",
+      "summary": "11일 현지시간 브렌트유가 84.77달러, 미국 WTI가 77.20달러에 마감했어요. 이란 관련 긴장 완화 기대와 경기 둔화 우려가 겹쳤지만 공급 정상화가 확인된 건 아니에요.",
+      "category": "에너지",
+      "source": "로이터",
+      "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+    },
+    {
+      "title": "나스닥100에 앤트로픽·GM 편입, 코어위브 제외",
+      "summary": "나스닥이 지수의 정기 변경 명단을 발표했어요. 새 구성은 21일 미국 증시 개장 전에 반영돼, 나스닥100을 추종하는 ETF의 보유 종목도 달라져요.",
+      "category": "테크·증시",
+      "source": "나스닥",
+      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+    },
+    {
+      "title": "폭스바겐, 차세대 차량용 칩 공동 개발",
+      "summary": "폭스바겐은 독일 드레스덴을 반도체 연구 거점으로 삼고 협력사와 운전자 보조·인포테인먼트용 칩을 개발하겠다고 발표했어요. 첫 차량 적용 목표는 2030년대 전반이에요.",
+      "category": "자동차·테크",
+      "source": "폭스바겐 그룹",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911"
+    },
+    {
+      "title": "벨기에 총리, 예산 합의 실패로 사임",
+      "summary": "5당 연정이 내년도 예산에 합의하지 못하자 바르트 더베버 총리가 12일 사임했고 국왕이 이를 수리했어요. 현 정부는 당분간 과도 체제로 업무를 맡습니다.",
+      "category": "유럽 정치",
+      "source": "AP",
+      "url": "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684"
+    },
+    {
+      "title": "세르비아 베오그라드 인근 공장 폭발로 주민 대피",
+      "summary": "베오그라드 인근 바리치에서 공장 폭발이 발생해 주민이 대피했어요. 당국이 현장 대응과 원인 조사를 진행 중이에요.",
+      "category": "사회",
+      "source": "AP",
+      "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+    },
+    {
+      "title": "독일 전역에서 AfD 반대 집회",
+      "summary": "극우 성향 독일대안당(AfD)이 작센안할트주 정부 수반을 차지한 뒤 12일 베를린과 함부르크 등에서 수만 명이 항의했어요. AfD와 협력하지 않던 정당들의 관행을 두고 논쟁이 이어지고 있습니다.",
+      "category": "유럽 정치",
+      "source": "알자지라",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+    }
+  ]
+}
