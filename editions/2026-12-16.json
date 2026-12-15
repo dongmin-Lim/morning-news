@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-16",
+  "from": "2026-12-15",
+  "to": "2026-12-15",
+  "domestic": [
+    {
+      "title": "코스피 2.36% 하락, 환율 1,344.4원",
+      "category": "경제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215148500002",
+      "summary": "코스피가 5,010.04로 마감했고, 원·달러 환율은 주간 거래 기준 22.1원 오른 1,344.4원을 기록했습니다.",
+      "detail": [
+        "코스피는 직전 거래일보다 121.20포인트 하락했습니다. 반면 코스닥은 0.86% 오른 740.52로 마쳐 두 시장의 방향이 갈렸습니다.",
+        "환율 수치는 서울 외환시장의 오후 3시 30분 기준입니다. 이후 야간 거래의 종가와는 구분해야 합니다."
+      ]
+    },
+    {
+      "title": "한은, 물가 목표 2% 유지",
+      "category": "경제",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?depth=201265&menuNo=201265&nttId=11067818&programType=newsData&relate=Y",
+      "summary": "한국은행이 2% 물가안정목표를 유지했습니다. 올해 1~11월 소비자물가가 2.7% 오른 가운데 물가가 상당 기간 목표를 웃돌 것으로 봤습니다.",
+      "detail": [
+        "1~11월 물가 상승률은 지난해 같은 기간의 2.1%보다 높았습니다. 한은은 국제유가가 뛰면서 늘어난 비용이 상품과 서비스 가격으로 옮겨간 점을 지목했습니다.",
+        "반도체 경기 호조로 수요 측 물가 압력도 커질 수 있다는 평가입니다. 목표를 유지하는 것과 기준금리를 결정하는 것은 별개입니다."
+      ],
+      "detailSources": [
+        {
+          "name": "KDI 경제정보센터",
+          "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291383"
+        }
+      ]
+    },
+    {
+      "title": "한덕수 파기환송심 첫 공판",
+      "category": "사회",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612151715001",
+      "summary": "서울고법이 한덕수 전 총리의 내란 중요임무종사 혐의 파기환송심을 시작했습니다. 재판부는 비상계엄 선포 이후 행위도 다시 살피겠다고 밝혔습니다.",
+      "detail": [
+        "대법원은 지난달 징역 15년을 선고한 원심을 일부 무죄 취지로 깨고 사건을 서울고법에 돌려보냈습니다.",
+        "환송심의 핵심 쟁점은 다시 판단해야 할 행위의 범위입니다. 이번 공판에서 최종 유무죄가 결정된 것은 아닙니다."
+      ]
+    },
+    {
+      "title": "김정관 산업장관 방미…관세·투자 협의",
+      "category": "경제",
+      "source": "뉴스핌",
+      "url": "https://search.newspim.com/news/view/20261215000436",
+      "summary": "김정관 산업통상부 장관이 한미 관세합의 이행과 대미 투자 후속 논의를 위해 미국으로 출국했습니다. 추가 관세 여부는 확정되지 않았습니다.",
+      "detail": [
+        "미국은 최근 무역법 301조에 따른 과잉생산 조사 결과를 내놓았습니다. 한국에 대한 기존 15% 수준을 유지하는 방안과 향후 상향 가능성을 구분해서 봐야 합니다.",
+        "이번 방문에서는 투자 실행 문제도 논의 대상입니다. 15일 확인된 새 진전은 장관의 출국이며, 협의 결과 발표가 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214131400003"
+        }
+      ]
+    },
+    {
+      "title": "LG이노텍, 반도체 기판에 3조원 투자",
+      "category": "테크",
+      "source": "LG",
+      "url": "https://www.lg.co.kr/media/release/30896",
+      "summary": "LG이노텍이 2029년까지 국내와 베트남의 반도체 기판 사업에 3조원 규모를 투자한다고 밝혔습니다. 국내 신공장과 베트남 생산설비가 핵심입니다.",
+      "detail": [
+        "회사는 국내 FC-BGA 신공장에 약 1.1조원, 베트남 현지 설비와 인프라에 약 1.2조원을 배정했습니다.",
+        "FC-BGA는 고성능 칩과 회로기판을 연결하는 패키지 기판입니다. 이번 발표는 생산능력을 늘리는 투자 계획으로, 투자액이 이미 집행됐다는 뜻은 아닙니다."
+      ]
+    },
+    {
+      "title": "‘모두의 AI’ 3종 출시…첫날 접속 차질 후 정상화",
+      "category": "테크",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215072252017",
+      "summary": "SK텔레콤·카카오·KT의 대국민 AI 서비스가 15일 시작됐습니다. 초반 접속이 몰리면서 한때 이용에 차질이 빚어졌으나 오후 들어 정상화됐습니다.",
+      "detail": [
+        "SK텔레콤 에이닷올, 카카오 톡톡박사, KT 큐브이음이 각각 문을 열었습니다. 한 앱을 공통으로 쓰는 것이 아니라 회사별로 서로 다른 서비스를 제공합니다.",
+        "기차표 조회·예매, 문서 편집, 공공서비스 안내 등 서비스마다 할 수 있는 일이 다릅니다. 정부는 구독료를 받지 않는 대국민 사업으로 소개했습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977972"
+        }
+      ]
+    },
+    {
+      "title": "EU 산업가속화법 대응…한국산 차·부품 동등 대우 요구",
+      "category": "경제",
+      "source": "산업통상부",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172546/view?mno=&pageIndex=1",
+      "summary": "산업부가 민관 태스크포스 회의를 열어 EU 산업가속화법 대응을 점검했습니다. 한국산 완성품과 부품이 EU산과 동등한 대우를 받도록 요구할 방침입니다.",
+      "detail": [
+        "유럽의회 상임위는 14일 관련 안을 통과시켰습니다. 한국의 대응은 공공조달과 공공지원에서 역내산 요건이 한국 기업에 어떻게 적용될지에 초점을 맞춥니다.",
+        "최종 문안은 아직 확정되지 않았습니다. 실제 수출 영향은 의회·이사회 협상과 적용 범위가 정해진 뒤 판단할 수 있습니다."
+      ]
+    },
+    {
+      "title": "대법, 윤석열 무상 여론조사 사건 24일 선고",
+      "category": "사회",
+      "source": "MBC",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10000749_36919.html",
+      "summary": "대법원이 윤석열 전 대통령과 명태균 씨의 정치자금법 위반 혐의 상고심 선고를 24일로 잡았습니다. 윤 전 대통령은 2심에서 무죄를 선고받았습니다.",
+      "detail": [
+        "쟁점은 명 씨가 무상 제공한 것으로 지목된 여론조사를 정치자금법상 기부로 볼 수 있는지입니다.",
+        "15일 확인된 것은 선고기일 지정입니다. 2심 결론과 대법원의 최종 판단을 구별해야 합니다."
+      ]
+    },
+    {
+      "title": "자동차 안전평가, iX3·셀토스·A6 종합 1등급",
+      "category": "자동차",
+      "source": "국토교통부",
+      "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092734",
+      "summary": "올해 국내 자동차 안전도평가 10종 중 BMW iX3, 기아 셀토스, 아우디 A6가 종합 1등급을 받았습니다. iX3는 별도 전기차 안전성 평가에서도 1등급입니다.",
+      "detail": [
+        "평가 대상은 전기차 6종과 내연기관차 4종입니다. 올해 사고예방 분야에는 운전자 졸음·전방주시 태만을 감지하는 장치 평가가 추가됐습니다.",
+        "충돌 후 구동 배터리 안전성도 올해부터 평가하지만, 별도 전기차 평가에 들어갑니다. 종합 등급에 포함되는 항목은 아닙니다."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_1_2026-10-18.jpg/960px-BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_1_2026-10-18.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_1_2026-10-18.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Strubbl",
+        "caption": "자료사진: 독일 뮌헨 BMW 벨트의 iX3 50 xDrive. 국내 평가에 사용된 차량은 아닙니다.",
+        "alt": "BMW 벨트에 전시된 BMW iX3 50 xDrive",
+        "width": 960,
+        "height": 640
+      }
+    },
+    {
+      "title": "상암서 운전석 비운 GV80 자율주행택시 운행",
+      "category": "자동차",
+      "source": "서울특별시",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472072&srchCtgry=467",
+      "summary": "서울 상암 DMC에서 라이드플럭스의 레벨 4 시스템을 장착한 GV80이 시민 대상 운행을 시작했습니다. 운전석은 비우되 초기에는 조수석에 시험운전자가 동승합니다.",
+      "detail": [
+        "시범운행은 한 대로 시작했습니다. 평일 오전 10시부터 오후 5시까지 무료이며, 뒷좌석에 최대 세 사람이 탈 수 있습니다.",
+        "셔클 앱으로 지정 승하차 지점의 차량을 부르고 문을 열 수 있습니다. 별도 시스템을 장착한 시범 차량으로, 일반 판매 GV80에 같은 기능이 제공된다는 뜻은 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "현대차그룹 셔클 안내",
+          "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform"
+        },
+        {
+          "name": "뉴스1 첫날 탑승 사진",
+          "url": "https://www.news1.kr/photos/8264818"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "title": "G20 우크라이나 공방, 러시아가 유럽 비판에 반박",
+      "category": "외교",
+      "source": "로이터",
+      "url": "https://www.investing.com/news/world-news/kremlin-says-european-g20-criticism-of-putin-reflects-refusal-to-narrow-positions-on-ukraine-5086976",
+      "summary": "러시아가 마이애미 G20에서 나온 유럽 정상들의 비판을 15일 공개 반박했습니다. 우크라이나 전쟁 해법을 놓고 정상회의에서 드러난 이견이 이어졌습니다.",
+      "detail": [
+        "유럽 정상들은 G20에서 러시아의 전쟁 책임을 강조했습니다. 크렘린은 유럽이 러시아와의 입장 차를 좁힐 의사가 없다고 주장했습니다.",
+        "크렘린은 우크라이나·미국·유럽과 해법을 논의할 수 있다고 밝혔지만, 이는 러시아 측 입장으로 합의 성립을 뜻하지는 않습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "알자지라 정상회의 취재",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+        }
+      ]
+    },
+    {
+      "title": "러시아·우크라이나, 포로 500명씩 교환",
+      "category": "외교",
+      "source": "AP",
+      "url": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142",
+      "summary": "러시아와 우크라이나가 첫 단계에서 전쟁 포로를 각각 500명씩 돌려보냈다고 양측이 밝혔습니다.",
+      "detail": [
+        "이번 교환은 양측이 실제로 포로를 인도했다는 점에서 정상회의의 외교 발언과는 별도의 진전입니다.",
+        "발표된 수치는 이번 단계의 교환 인원입니다. 교환이 진행됐다고 해서 전쟁을 멈추는 별도 합의가 성립한 것은 아닙니다."
+      ]
+    },
+    {
+      "title": "테슬라 감독형 주행보조, EU 전역 형식승인",
+      "category": "자동차",
+      "source": "네덜란드 RDW",
+      "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+      "summary": "네덜란드 차량당국은 테슬라의 감독형 주행보조 TAD가 15일부터 EU 전역에서 승인됐다고 밝혔습니다. 운전자 감독이 필요한 기능으로, 무인 자율주행 승인은 아닙니다.",
+      "detail": [
+        "TAD는 종전 FSD Supervised로 알려졌던 운전자 보조 시스템입니다. EU 차원의 승인으로 개별 국가에 한정됐던 적용 범위를 넓힐 수 있게 됐습니다.",
+        "승인이 모든 차에 즉시 활성화된다는 의미는 아닙니다. 실제 이용 가능 여부는 차량 사양과 시장별 배포를 따로 확인해야 하며 한국 승인과도 별개입니다."
+      ]
+    },
+    {
+      "title": "미국 11월 생산자물가 0.1% 하락",
+      "category": "경제",
+      "source": "미 노동통계국",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "미국의 11월 최종수요 생산자물가지수가 전월보다 0.1% 내렸습니다. 상품 가격 하락과 서비스 가격 상승이 엇갈렸습니다.",
+      "detail": [
+        "계절조정 기준으로 상품은 1.4% 하락했고 서비스는 0.5% 상승했습니다. 전체 지수 하락만 보면 이 차이를 놓치기 쉽습니다.",
+        "생산자물가는 판매자가 받는 가격을 보는 지표입니다. 소비자물가나 금리 경로를 이 수치 하나로 단정할 수는 없습니다."
+      ]
+    },
+    {
+      "title": "미국·베트남, 무역협정 협상 실질 타결 발표",
+      "category": "경제",
+      "source": "백악관",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+      "summary": "미국과 베트남이 마이애미에서 상호무역협정 협상이 실질적으로 마무리됐다고 밝혔습니다. 공동성명만으로 미국의 최종 관세율이 확정된 것은 아닙니다.",
+      "detail": [
+        "14일 미국 현지의 공동 발표는 한국시간 15일에 전해졌습니다. 공동성명은 기존 양국 무역·투자 관계 위에 새 협정을 더하는 구조를 설명합니다.",
+        "내용 발표와 정식 발효는 서로 다른 단계입니다. 기업에는 최종 관세율과 품목별 적용 조건이 중요하게 남아 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "베트남 정부 통신사 VNA",
+          "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-15-post357248.vnp"
+        }
+      ]
+    },
+    {
+      "title": "로이터: 엔비디아, 중국향 일부 AI칩 출하 중단 통보",
+      "category": "테크",
+      "source": "로이터",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+      "summary": "엔비디아가 미국 수출 규정을 충족하는 일부 AI 칩도 중국 고객에게 출하를 중단한다고 알렸다고 로이터가 보도했습니다. 취재원 보도로, 모든 제품이 해당한다는 뜻은 아닙니다.",
+      "detail": [
+        "로이터는 이 사안을 아는 두 사람을 인용했습니다. 보도에서 말하는 조치는 수출 규정이 새로 바뀌었다는 발표와 구별됩니다.",
+        "보도대로라면 규제상 판매할 수 있는 칩도 실제 공급은 줄어들 수 있습니다. 적용 제품 전체와 중단 기간은 단정하기 어렵습니다."
+      ]
+    },
+    {
+      "title": "영국 8~10월 실업률 4.7%",
+      "category": "경제",
+      "source": "영국 통계청",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+      "summary": "영국 통계청이 8~10월 실업률을 4.7%로 집계했습니다. 직전 3개월 집계인 7~9월의 4.6%보다 높았습니다.",
+      "detail": [
+        "4.7%는 16세 이상 인구의 노동시장 조사에서 산출한 3개월 추정치입니다. 10월 한 달이나 발표일의 실업률은 아닙니다.",
+        "연속 발표의 3개월 구간은 서로 두 달이 겹칩니다. 작은 차이를 해석할 때는 고용·임금 지표와 함께 보는 편이 유용합니다."
+      ]
+    },
+    {
+      "title": "중국 중·동부 폭설과 어는 비로 교통 차질",
+      "category": "사회",
+      "source": "로이터",
+      "url": "https://www.channelnewsasia.com/east-asia/central-eastern-china-blizzards-rain-travel-6717036",
+      "summary": "중국 중부와 동부 일부에서 폭설과 어는 비가 이어져 15일 이동에 차질이 빚어졌습니다.",
+      "detail": [
+        "지역에 따라 눈뿐 아니라 강풍과 기온 급강하가 겹쳤습니다. 어는 비는 지면에 닿자마자 얼어 도로 상황을 악화시킬 수 있습니다.",
+        "전국이 같은 조건은 아닙니다. 기사에서 전한 교통 차질은 폭설과 결빙의 영향을 받은 중·동부 일부 지역에 해당합니다."
+      ]
+    },
+    {
+      "title": "미쓰비시 신형 파제로, 호주·뉴질랜드 판매 개시",
+      "category": "자동차",
+      "source": "미쓰비시자동차",
+      "url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261215_1.html",
+      "summary": "미쓰비시가 호주와 뉴질랜드에서 트라이톤 기반 신형 파제로를 판매하기 시작했습니다. 사다리형 프레임에 슈퍼셀렉트 4WD-II를 포함한 통합 구동 제어를 적용했습니다.",
+      "detail": [
+        "태국에서 10월 먼저 출시한 뒤 오세아니아로 판매를 넓혔습니다. 현지 고속도로와 비포장도로에 맞춰 서스펜션과 전동식 조향 세팅을 조정했다고 회사는 설명했습니다.",
+        "ANCAP 등급은 호주 5별, 뉴질랜드 4별로 다릅니다. ANCAP은 뉴질랜드 사양에 사고 시 긴급통화 기능이 없는 점을 등급 차이의 이유로 들었습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "ANCAP 호주·뉴질랜드 평가",
+          "url": "https://www.ancap.com.au/media-and-gallery/media-releases/ancap-unwraps-new-safety-ratings-for-nine-models-ahead-of-christmas"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2026_Mitsubishi_Pajero_2.4_GSR.jpg/960px-2026_Mitsubishi_Pajero_2.4_GSR.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Mitsubishi_Pajero_2.4_GSR.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Chanokchon",
+        "caption": "자료사진: 태국 전시장의 같은 세대 파제로 2.4 GSR. 호주·뉴질랜드 판매 사양과 다를 수 있습니다.",
+        "alt": "태국에 전시된 미쓰비시 파제로 2.4 GSR",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "title": "5세대 투싼, 유럽 사양 체코 양산 시작",
+      "category": "자동차",
+      "source": "현대차 체코공장",
+      "url": "https://www.hyundai-motor.cz/en/press/hyundai-motor-marks-production-of-all-new-tucson-suv/",
+      "summary": "현대차가 체코 노쇼비체에서 유럽 사양 5세대 투싼의 양산을 시작했습니다. 245마력 풀하이브리드와 6단 수동 선택이 가능한 150마력 가솔린이 포함됩니다.",
+      "detail": [
+        "12월 7일 공장 행사와 15일 양산 개시는 별개입니다. 현지 취재는 가솔린과 마일드·풀하이브리드가 먼저 생산된다고 전했습니다.",
+        "플러그인 하이브리드는 2027년 3월 생산 예정입니다. 이번 일정은 유럽 사양에 관한 것으로 한국 출시일을 뜻하지 않습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "iDNES 체코공장 취재·영상",
+          "url": "https://www.idnes.cz/auto/zpravodajstvi/hyundai-uz-v-cesku-tucson-nejen-vyrabi-ten-novy-tu-i-ladil-a-testoval.A261207_171853_automoto_fdv"
+        }
+      ]
+    }
+  ]
+}
