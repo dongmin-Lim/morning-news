@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-18",
+  "from": "2026-12-17",
+  "to": "2026-12-17",
+  "domestic": [
+    {
+      "title": "통합 대한항공 출범, 아시아나 합병 마무리",
+      "summary": "대한항공이 아시아나항공과의 통합 절차를 마치고 단일 항공사로 출범했습니다. 기존 예약과 마일리지는 항목별 이용 안내를 확인해야 합니다.",
+      "category": "산업",
+      "source": "대한항공",
+      "url": "https://news.koreanair.com/?p=34478",
+      "detail": [
+        "두 회사가 2020년 인수 계약을 맺은 뒤 이어진 통합 절차가 마무리됐습니다. 국내 대형 항공사의 장거리 노선과 환승 운영이 한 회사로 모이게 됩니다.",
+        "기존 아시아나 마일리지를 합병일에 모두 자동 전환하는 것은 아닙니다. 별도 관리 기간이 있어 보유 마일리지의 유효기간과 이용 조건을 따져볼 필요가 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "아시아나 마일리지 통합 방안 문답",
+          "url": "https://www.yna.co.kr/view/AKR20260915092900002"
+        }
+      ]
+    },
+    {
+      "title": "삼성전자, 미국 텍사스 반도체 투자 최대 1,330억 달러로 확대",
+      "summary": "삼성전자가 오스틴과 테일러의 투자 계획을 기존 370억 달러 규모에서 최대 1,330억 달러로 늘렸습니다.",
+      "category": "테크",
+      "source": "삼성전자",
+      "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+      "detail": [
+        "현지시간 16일 발표가 한국시간 17일 새벽 전해졌습니다. 계획에는 텍사스 반도체 생산시설 추가 건설이 포함됩니다.",
+        "1,330억 달러는 기존 계획을 포함한 전체 상한입니다. 추가분만 1,330억 달러인 것도, 전체 금액이 이미 집행된 것도 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "투자 발표 한국시간 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261217004000075"
+        }
+      ]
+    },
+    {
+      "title": "조희대 탄핵심판 개시 후 헌재 첫 전원재판부 평의",
+      "summary": "헌법재판소가 17일 첫 전원재판부 평의를 열었습니다. 첫 변론준비기일은 29일로 잡혀 있습니다.",
+      "category": "사회",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217179500004",
+      "detail": [
+        "전원재판부 평의는 재판관들이 모이는 비공개 절차입니다. 어떤 안건에 시간을 얼마나 썼는지와 구체적인 논의 내용은 공개되지 않았습니다.",
+        "변론준비기일은 당사자들의 주장을 정리하고 증거와 향후 절차를 논의하는 자리로, 탄핵 인용 여부를 결정하는 선고와는 다릅니다."
+      ],
+      "detailSources": [
+        {
+          "name": "첫 변론준비기일 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261217060000004"
+        }
+      ]
+    },
+    {
+      "title": "제네시스 G80 하이브리드 국내 출시, 352마력·7단",
+      "summary": "후륜 기반 2.5 터보 하이브리드 세단의 계약이 시작됐습니다. 친환경차 세제 혜택 적용 전 6,880만 원부터입니다.",
+      "category": "자동차",
+      "source": "현대자동차그룹",
+      "url": "https://www.hyundaimotorgroup.com/ko/news/genesis-g80-hybrid-launch",
+      "detail": [
+        "시동 모터와 구동 모터를 엔진에 조합했고 하이브리드용 7단 변속기를 썼습니다. 일반 G80보다 휠베이스가 130mm 늘었습니다.",
+        "공인 복합연비 14.1km/L는 18인치 휠·2WD 기준입니다. 함께 나온 2028년형 가솔린 G80의 상품성 변경은 하이브리드 출시와 별개입니다."
+      ],
+      "detailSources": [
+        {
+          "name": "제네시스 공식 외관·실내 보기",
+          "url": "https://www.genesis.com/kr/ko/models/g80"
+        }
+      ]
+    },
+    {
+      "title": "서울 아파트 매매가 0.10% 하락, 3주째 내림세",
+      "summary": "한국부동산원 주간 조사에서 서울의 하락 폭이 커졌습니다. 전국 매매가격은 보합이었고 전셋값은 0.05% 올랐습니다.",
+      "category": "부동산",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217092651003",
+      "detail": [
+        "이번 통계는 12월 14일 기준으로 17일 발표됐습니다. 강남 3구의 약세가 한강변과 서울의 다른 지역으로도 번지는 흐름이 나타났습니다.",
+        "서울 전체 평균과 개별 단지의 실제 거래가격은 다를 수 있습니다. 매매가격과 전세가격의 방향도 이번 조사에서 달랐습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "전국·전세 지수",
+          "url": "https://www.newspim.com/news/view/20261217000872"
+        }
+      ]
+    },
+    {
+      "title": "임웅순 외교부 장관 임명",
+      "summary": "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다. 한미 정상회담을 앞두고 외교부 장관이 임명됐습니다.",
+      "category": "외교",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217015100001",
+      "detail": [
+        "재가는 이 대통령의 페루 방문 중 이뤄졌습니다. 청와대는 국회 인사청문경과보고서 재송부 시한이 지난 뒤 임명했다고 설명했습니다.",
+        "임 장관은 17일 출국했습니다. 정상회담에서의 참석과 역할은 실제 회담 일정을 기준으로 구분해 볼 필요가 있습니다."
+      ]
+    },
+    {
+      "title": "한국은행 노조, 본부 이전 반대 파업투표 추진",
+      "summary": "한국은행 노조가 본부 지방 이전 움직임에 반발해 조합원 찬반투표를 추진하고 민주당 지도부에 면담을 요청했습니다.",
+      "category": "경제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217042751002",
+      "detail": [
+        "노조는 서울 본부에서 집회를 열고 이전 논의에 대한 사전 협의가 없었다고 비판했습니다.",
+        "파업 찬반투표 추진 발표는 실제 파업 돌입과는 다릅니다. 본부 이전에 대한 최종 결정이 나왔다는 의미도 아닙니다."
+      ]
+    },
+    {
+      "title": "코스피 2.26% 오른 5,153.66, 원·달러 1,344.80원",
+      "summary": "반도체주 강세로 코스피가 5,100선을 회복했습니다. 원·달러 환율은 주간 거래 기준 5.20원 내렸습니다.",
+      "category": "경제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217141200008",
+      "detail": [
+        "코스닥도 약 1.5% 오르며 전날 하락을 일부 되돌렸습니다. 코스피에서는 기관 매수가 유입됐지만 외국인 순매도는 이어졌습니다.",
+        "환율은 서울 외환시장의 오후 3시 30분 주간 거래 기준입니다. 야간 거래와 구분해야 합니다."
+      ],
+      "detailSources": [
+        {
+          "name": "서울 외환시장 주간 마감",
+          "url": "https://real.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261217161557276"
+        }
+      ]
+    },
+    {
+      "title": "교육부, 수능 스마트기기 부정행위 6명에 10년 응시 제한",
+      "summary": "교육부는 2027학년도 수능 부정행위를 심의한 뒤 스마트기기를 실제 문제 풀이에 활용한 6명에게 응시 제한을 결정했다고 밝혔습니다.",
+      "category": "교육",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217045651530",
+      "detail": [
+        "수능은 11월 19일에 치러졌고, 교육부의 심의 결과는 12월 17일 공개됐습니다. 심의 대상은 475건이었습니다.",
+        "10년 제한은 스마트기기를 문제 풀이에 사용한 해당 사례에 적용됩니다. 전체 심의 대상에게 동일한 제재가 내려진 것은 아닙니다."
+      ]
+    },
+    {
+      "title": "멕시코, 한국 화장품 관세 면제 가능성 검토",
+      "summary": "셰인바움 멕시코 대통령이 한국산 화장품의 관세 면제 가능성을 검토하겠다고 밝혔습니다. 면제가 확정된 것은 아닙니다.",
+      "category": "통상",
+      "source": "MBC",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/10001347_36911.html",
+      "detail": [
+        "이재명 대통령은 마이애미 G20에서 한국 화장품의 관세 면제 또는 면세 물량을 요청했습니다. 이번에는 멕시코 측이 귀국 후 검토 의사를 공개했습니다.",
+        "이 대통령은 한국 측 실무부서도 신속히 나서겠다고 밝혔습니다. 적용 품목이나 시행 시점은 아직 공개되지 않았습니다."
+      ]
+    }
+  ],
+  "world": [
+    {
+      "category": "테크·규제",
+      "title": "EU, 틱톡에 19억 1,000만 유로 과징금",
+      "summary": "EU 집행위원회가 사용자의 과도한 이용을 유도하는 설계 위험을 틱톡이 충분히 줄이지 않았다고 판단했습니다. 미성년자와 취약한 성인 이용자 보호가 핵심입니다.",
+      "source": "EU 집행위원회",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "detail": [
+        "집행위는 화면이 끝없이 이어지는 스크롤, 자동재생, 짧은 영상과 강하게 개인화된 추천이 이용을 멈추기 어렵게 만든다고 봤습니다. 기존 이용시간 관리 도구만으로는 이 위험을 충분히 줄이지 못했다고 판단했습니다.",
+        "17일 발표는 지난 2월의 예비 판단을 거친 디지털서비스법 위반 결정입니다. 집행위는 틱톡에 서비스 설계 개선을 요구했고, 결정에 따르지 않으면 별도 이행강제금을 부과할 수 있다고 밝혔습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "EU 집행위원회 결정 전문 요약",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "category": "국제·정치",
+      "title": "필리핀 상원, 사라 두테르테 부통령 파면",
+      "summary": "필리핀 상원이 17일 탄핵재판에서 사라 두테르테 부통령의 재산 형성 경위가 소명되지 않았다는 혐의를 인정했습니다. 부통령직을 잃고 앞으로 공직을 맡을 수 없게 됐습니다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/3e24aae8219f869dcdb1104a45ee12f8",
+      "detail": [
+        "상원에서 유죄 15표, 무죄 4표, 기권 1표가 나왔습니다. 현지 GMA에 따르면 유죄에 필요한 표는 14표였습니다.",
+        "이번 결정은 하원이 제출한 탄핵소추를 심리한 상원의 판단입니다. 전직 대통령 로드리고 두테르테의 딸인 사라 두테르테의 향후 공직 진출에도 영향을 주지만, 결정 자체는 별도 형사재판의 선고가 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "GMA 현지 표결 보도",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+        }
+      ]
+    },
+    {
+      "category": "국제·통상",
+      "title": "EU·인도, 브뤼셀서 자유무역협정 서명",
+      "summary": "EU와 인도가 현지시간 16일 브뤼셀에서 자유무역협정에 서명했습니다. 지난 1월 협상 타결에 이어 서명까지 마쳤지만 발효 절차는 남아 있습니다.",
+      "source": "EU 이사회",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/pdf/",
+      "detail": [
+        "양측 정상은 EU에서 인도로 수출하는 상품의 96% 이상, 인도에서 EU로 수출하는 상품의 99% 이상에 대해 무역을 자유화한다고 밝혔습니다. 모든 품목의 관세가 한꺼번에 0%로 내려간다는 뜻은 아닙니다.",
+        "양측은 연구 협력 프로그램 참여와 기후 지원도 별도로 발표했습니다. 협정이 실제 적용되려면 유럽의회 동의와 이후 EU 이사회의 최종 채택 등 절차를 더 거쳐야 합니다."
+      ],
+      "detailSources": [
+        {
+          "name": "EU 조약 서명·발효 기록",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023"
+        },
+        {
+          "name": "EU 이사회 승인 절차",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+        }
+      ]
+    },
+    {
+      "category": "경제·금리",
+      "title": "유럽중앙은행은 금리 인상, 영란은행은 동결",
+      "summary": "유럽중앙은행은 17일 예금금리를 2.75%로 0.25%포인트 높였습니다. 영란은행은 이날 기준금리를 4.00%로 유지했습니다.",
+      "source": "유럽중앙은행",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.hu.html",
+      "detail": [
+        "유럽중앙은행은 높은 에너지 가격이 다른 상품과 서비스의 가격에 번지는 것을 막기 위해 주요 정책금리 세 가지를 모두 올렸습니다. 새 금리는 23일부터 적용됩니다.",
+        "영란은행은 5대 4로 동결을 결정했습니다. 반대한 위원 네 명은 4.25%로 올리자는 입장이어서 이번 동결로 금리 방향에 대한 이견이 해소된 건 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "영란은행 12월 회의록",
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "category": "자동차·통상",
+      "title": "미 상원, 중국계 차량 판매 제한 법안 가결",
+      "summary": "미국 상원이 현지시간 16일(한국시간 17일) 중국계 차량의 미국 진입을 최소 2042년까지 제한하는 법안을 만장일치로 가결했습니다. 상원이 고친 법안이어서 당시 하원의 재표결이 남아 있었습니다.",
+      "source": "로이터",
+      "url": "https://new.streetinsider.com/Reuters/US%2BSenate%2Bpasses%2BChinese%2Bcar%2Bban%2Bthrough%2Bat%2Bleast%2B2042/27486314.html",
+      "detail": [
+        "법안은 중국에서 생산한 차만 보는 게 아니라 자동차 업체의 중국계 지분도 따집니다. 상원안은 2029년까지 지분 25% 이상, 2030년부터 20% 이상인 업체에 기준을 적용하도록 했습니다.",
+        "미국은 이미 커넥티드카 소프트웨어·하드웨어 규제로 중국 업체의 진입을 제한해 왔습니다. 상원 표결로 곧바로 새 제한이 발효된 것은 아닙니다."
+      ]
+    },
+    {
+      "category": "외교·제재",
+      "title": "EU, 러시아 경제 제재 2029년 말까지 연장",
+      "summary": "EU 이사회가 17일 발표한 22차 제재에 따라 대러 경제 제재가 3년 더 이어집니다. 러시아 은행뿐 아니라 제3국 금융기관을 거치는 거래도 추가로 제한합니다.",
+      "source": "EU 이사회",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "detail": [
+        "EU는 러시아 은행 6곳을 자산동결 대상에 추가했습니다. 러시아와 키르기스스탄·세르비아·베트남 등 제3국의 금융기관을 포함한 63곳과의 거래도 차단하기로 했습니다.",
+        "제재 연장 기한은 2029년 12월 말입니다. 새 묶음에는 에너지 수입원과 가상자산을 이용한 제재 우회에 대한 제한도 포함됐습니다."
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "혼다 베젤 하이브리드, 일본에 트레일스포츠 추가",
+      "summary": "혼다가 17일 일본형 베젤에 e:HEV 트레일스포츠를 추가하고 RS를 일부 개량한다고 발표했습니다. 판매는 일본에서 18일 시작하며 트레일스포츠는 343만 9,700엔부터입니다.",
+      "source": "혼다 공식 발표",
+      "url": "https://global.honda/jp/news/2026/4261217-vezel.html",
+      "detail": [
+        "1.5L 엔진과 모터 두 개를 쓰는 하이브리드로, 두 트림 모두 전륜구동과 사륜구동을 고를 수 있습니다. 혼다 S+ 시프트는 엔진 회전수와 소리 등으로 변속 감각을 구현하는 기능으로, 새 다단 변속기를 달았다는 뜻은 아닙니다.",
+        "일본 세금 포함 가격은 트레일스포츠가 전륜 343만 9,700엔·사륜 365만 9,700엔, RS가 전륜 383만 200엔·사륜 405만 200엔입니다. 이번 발표는 일본 판매 사양입니다."
+      ],
+      "detailSources": [
+        {
+          "name": "혼다 베젤 공식 모델 사진",
+          "url": "https://www.honda.co.jp/VEZEL/"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Honda_Vezel_eHEV_RS_2025_JAPAN_Front.jpg/960px-Honda_Vezel_eHEV_RS_2025_JAPAN_Front.jpg",
+        "alt": "빨간색 2025년형 혼다 베젤 e:HEV RS 전면",
+        "caption": "2025년형 일본 베젤 e:HEV RS 자료사진. 이번 개량형이나 트레일스포츠가 아닙니다.",
+        "credit": "Suzuki-Ham / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Vezel_eHEV_RS_2025_JAPAN_Front.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "category": "사회·재난",
+      "title": "인도 서벵골 탄광, 갇힌 노동자 수색 계속",
+      "summary": "서벵골주 아산솔 인근 탄광 폭발 뒤 구조팀이 17일에도 지하 수색을 이어갔습니다. 유독가스와 지반 붕괴 위험이 구조를 늦췄습니다.",
+      "source": "로이터",
+      "url": "https://www.marketscreener.com/news/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing-ce7850dcdf8ff521",
+      "detail": [
+        "폭발은 주말에 발생했지만 이날 구조대가 추가 사망자를 발견했고 아직 갇힌 노동자들이 남았다고 현지 당국은 설명했습니다.",
+        "사고 광산은 국영 석탄회사 계열사와 민간 사업자가 함께 운영했습니다. 구조팀은 계속 수색하고 있으며, 폭발 원인과 안전관리 책임에 대한 최종 판단은 나오지 않았습니다."
+      ]
+    },
+    {
+      "category": "경제·고용",
+      "title": "미국 신규 실업수당 청구 18만 1,000건으로 감소",
+      "summary": "미 노동부가 17일 발표한 주간 신규 실업수당 청구가 직전 주보다 1만 4,000건 줄었습니다. 변동을 줄여 보는 4주 평균도 하락했습니다.",
+      "source": "미국 노동부",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "detail": [
+        "12일로 끝난 주간의 계절조정 신규 청구는 18만 1,000건입니다. 직전 주 수치는 기존 19만 3,000건에서 19만 5,000건으로 수정됐습니다.",
+        "4주 이동평균은 18만 7,000건으로 직전 집계보다 5,250건 줄었습니다. 이 수치는 처음 실업수당을 신청한 건수이며, 이미 수당을 받고 있는 인원이나 전체 실업자 수와는 다릅니다."
+      ]
+    },
+    {
+      "category": "에너지·사회",
+      "title": "나이지리아 전력망, 이틀 연속 고장으로 광범위한 정전",
+      "summary": "나이지리아의 국가 전력망이 17일 다시 고장 나 전국 여러 지역에서 전기가 끊겼습니다. 전날 장애 뒤 복구에 나선 지 하루 만입니다.",
+      "source": "로이터",
+      "url": "https://sa.marketscreener.com/news/nigeria-s-power-grid-collapses-for-second-time-in-24-hours-operator-data-shows-ce7850dddb8bf722",
+      "detail": [
+        "전력망 운영기관 자료를 인용한 로이터에 따르면 16일 장애에 이어 17일 다시 전력 공급이 크게 줄었습니다. 이날 두 번째 장애의 원인은 즉시 확인되지 않았습니다.",
+        "로이터에 따르면 나이지리아의 설치 발전용량은 약 1만 3,000MW지만, 노후 설비와 송전 제약 때문에 실제 공급은 약 5,000MW에 그칩니다. 설치 가능 용량과 가정·사업장에 도달하는 전력은 같은 수치가 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "나이지리아 현지 전력망 자료 보도",
+          "url": "https://www.thecable.ng/breaking-nigerias-national-grid-suffers-second-collapse-in-two-days/"
+        }
+      ]
+    }
+  ]
+}
