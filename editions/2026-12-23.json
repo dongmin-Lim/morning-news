@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-23",
+  "from": "2026-12-22",
+  "to": "2026-12-22",
+  "domestic": [
+    {
+      "category": "경제",
+      "title": "정부, 2027년 성장률 3.9% 전망",
+      "summary": "정부는 내년 경제정책방향을 확정하고 실질 성장률을 3.9%로 전망했습니다. 일자리·서민금융·주거를 3대 민생 과제로 잡았습니다.",
+      "source": "재정경제부",
+      "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156794974",
+      "detail": [
+        "재정경제부의 전망은 한국은행이 앞서 제시한 4.1%보다 0.2%포인트 낮습니다. 정부는 한은 전망 이후 나온 소비 지표와 건설투자 여건을 고려했다고 설명했습니다.",
+        "3.9%는 민생 대책의 효과를 일부 반영한 전망치입니다. 이미 달성한 성장률은 아닙니다."
+      ]
+    },
+    {
+      "category": "사법",
+      "title": "조희대 탄핵심판 양측, 헌재에 입증계획 제출",
+      "summary": "국회 소추단은 전·현직 대법관 등 30여 명을 증인으로 신청했고, 조희대 대법원장 측은 대법관·재판연구관 증인 채택에 반대했습니다. 증인 채택은 아직 결정되지 않았습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222176251004",
+      "detail": [
+        "국회 측 신청 대상에는 이재명 대통령 공직선거법 사건의 파기환송심 재판부도 포함됐습니다.",
+        "조 대법원장 측은 재판 심리에 관여한 법관을 신문하는 것이 사법 독립을 침해한다는 입장입니다. 이는 당사자의 주장으로, 헌재 판단과는 구별됩니다."
+      ]
+    },
+    {
+      "category": "통상",
+      "title": "한국, USTR에 기존 관세 합의 수준 유지 요청",
+      "summary": "박정성 통상교섭본부장이 미국의 무역법 301조 과잉생산 조사와 관련해 기존 합의 수준을 유지해 달라고 요청했다고 산업통상부가 밝혔습니다. 미국의 새 확약이 나온 건 아닙니다.",
+      "source": "산업통상부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794968",
+      "detail": [
+        "워싱턴 현지 21일 열린 회동은 22일 국내에 공개됐습니다. 양측은 한미 공동설명자료의 이행 상황도 점검했습니다.",
+        "방미 기간 한국 측은 미국 의회와 업계에 국내 디지털 정책의 집행 방식도 설명했습니다."
+      ]
+    },
+    {
+      "category": "에너지",
+      "title": "산업용 전기요금, 2027년 4월부터 지역별 차등",
+      "summary": "정부는 내년 4월 1일부터 제주를 제외한 전국을 11개 구간으로 나눠 산업용 전기요금을 차등 적용한다고 밝혔습니다. 서울·경기 남부 대부분은 현 수준을 유지하고, 일부 비수도권은 인하됩니다.",
+      "source": "기후에너지환경부",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978497",
+      "detail": [
+        "계약전력 300kW 미만인 산업용(갑)과 300kW 이상인 산업용(을)이 모두 대상입니다. 이번 발표는 가정용 요금 개편이 아닙니다.",
+        "해남·안동·통영 등의 인하 폭은 kWh당 16.4원입니다. 최대 17.4원은 일부 지역이 석탄발전폐지지역으로 지정될 경우의 수치입니다."
+      ]
+    },
+    {
+      "category": "증시",
+      "title": "코스피 2.21% 하락…반도체주 약세",
+      "summary": "코스피는 5,173.41, 코스닥은 744.27로 각각 2.21%, 1.97% 하락했습니다. 미국의 대중 반도체 수출통제 입법이 국내 업계에 미칠 영향이 주목받았습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222137751008",
+      "detail": [
+        "코스피는 직전 거래일보다 116.93포인트 떨어졌습니다. 삼성전자와 SK하이닉스 등 반도체 대형주도 하락했습니다.",
+        "중국 내 기존 생산시설에 대한 예외 적용 가능성이 거론됐지만, 이날의 주가 움직임만으로 개별 기업의 규제 적용 여부를 판단할 수는 없습니다."
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "기아 PV5 카고 하이루프, 4,790만원에 국내 계약",
+      "summary": "기아가 카고 롱보다 전고를 295mm 높인 전기 화물밴의 국내 계약을 시작했습니다. 화물칸 실내고는 최대 1,815mm, 적재 용량은 5,165L입니다.",
+      "source": "현대자동차그룹",
+      "url": "https://www.hyundaimotorgroup.co.kr/ko/news/kia-pv5-cargo-high-roof-contract-launch",
+      "detail": [
+        "전고는 2,200mm로, 지하 주차장이나 하역장 출입 높이를 별도로 확인할 필요가 있습니다. 71.2kWh 배터리의 신고 주행거리는 340km입니다.",
+        "접은 조수석을 통해 운전석 공간과 적재함 사이를 오갈 수 있는 워크스루 모델은 기아가 2027년 출시를 예고한 별도 모델입니다."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2026_Kia_PV5_Cargo_in_Clear_White%2C_front_left.jpg/960px-2026_Kia_PV5_Cargo_in_Clear_White%2C_front_left.jpg",
+        "alt": "흰색 기아 PV5 카고 전면과 왼쪽 측면",
+        "caption": "자료사진: 일반형 PV5 카고. 기사 속 한국형 하이루프와 다릅니다.",
+        "credit": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Kia_PV5_Cargo_in_Clear_White%2C_front_left.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 553
+      }
+    },
+    {
+      "category": "물가",
+      "title": "11월 생산자물가, 전월 대비 0.4% 하락",
+      "summary": "한국은행이 발표한 11월 생산자물가가 넉 달 만에 전월 대비 하락했습니다. 다만 생산단계 비용이 낮아졌다고 해서 소비자물가도 바로 내려가는 것은 아닙니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11068050",
+      "detail": [
+        "잠정 지수는 2020년을 100으로 할 때 129.27입니다. 석탄·석유제품과 화학제품, 금융·보험서비스 가격 하락이 영향을 줬습니다.",
+        "한국은행은 누적된 원료비와 산업용 도시가스 부담이 소비자물가에 상방 압력으로 남아 있다고 봤습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450685"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221149700002"
+        }
+      ]
+    },
+    {
+      "category": "산업",
+      "title": "산업부·중기부, 내년도 기업지원 R&D 통합 공고",
+      "summary": "두 부처가 내년 기업지원 연구개발 사업을 한 번에 공고했습니다. 산업부는 제조업 AI 전환과 지역전략산업 등을 포함한 5.9조원 규모의 투자 계획을 제시했습니다.",
+      "source": "산업통상부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794969",
+      "detail": [
+        "산업부와 중기부 사업을 함께 공고해 기업이 부처별로 흩어진 지원 정보를 비교할 수 있도록 했습니다.",
+        "5.9조원은 산업부 계획 규모입니다. 개별 기업이 받을 지원액이나 선정 결과가 정해진 것은 아닙니다."
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "경부고속도로 5곳, 전기버스·화물차 전용 충전 시작",
+      "summary": "한국도로공사가 경부선 휴게소 5곳에 전기상용차 전용 충전기를 열었습니다. 승용차와 공용이었던 기존 시설과 달리 버스·화물차 전용입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222073000053",
+      "detail": [
+        "대상은 칠곡과 옥천의 양방향 휴게소, 기흥 부산 방향입니다. 각 휴게소에 300kW급 충전기 3기가 들어섰습니다.",
+        "정격 300kW는 충전기 사양으로, 차량이 실제로 받는 전력과 충전 시간은 차량 및 배터리 상태에 따라 달라집니다."
+      ],
+      "detailSources": [
+        {
+          "name": "뉴스1",
+          "url": "https://www.news1.kr/realestate/general/6394952"
+        },
+        {
+          "name": "더팩트",
+          "url": "https://news.tf.co.kr/read/economy/2404061.htm"
+        }
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "국산 AI 칩·기기 39개 실증 성과 공개",
+      "summary": "과기정통부가 기기에서 직접 AI를 처리하는 기술 등을 포함해 39개 실증 과제의 결과를 공개했습니다. 양계 관리 로봇 등 7개 제품의 시연도 진행했습니다.",
+      "source": "과학기술정보통신부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794836",
+      "detail": [
+        "성과공유회는 AI가 탑재된 기기, 기기 내부에서 실행하는 AI, 현장 검증을 지원하는 과제를 함께 다뤘습니다.",
+        "발표의 범위는 실증 성과입니다. 참여 제품 전체가 상용 판매를 시작하거나 양산을 마쳤다는 뜻은 아닙니다."
+      ]
+    }
+  ],
+  "world": [
+    {
+      "category": "국제",
+      "title": "유엔 안보리, 캐서린 폴러드 사무총장 직무대행 추천",
+      "summary": "안토니우 구테흐스 사무총장의 정식 후임을 정하지 못한 유엔 안전보장이사회가 캐서린 폴러드를 두 달간 직무대행으로 추천했다. 임명은 유엔 총회가 결정합니다.",
+      "source": "유엔",
+      "url": "https://www.un.org/en/security-council-recommends-catherine-pollard-caretaker-un-secretary-general",
+      "detail": [
+        "안보리는 미국 현지 21일 오후(한국시간 22일) 결의 2846호를 이의 없이 채택했다. 최종 임명권은 유엔 총회에 있다.",
+        "총회가 승인하면 가이아나 출신의 유엔 고위관료인 폴러드가 2027년 1월 1일부터 2월 28일까지 업무를 맡는다. 이 결의에 따라 폴러드는 정식 차기 사무총장 후보 대상에는 들어가지 않는다."
+      ],
+      "detailSources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/fbb80c64c40c1ef6858bf903caf2fe25"
+        }
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "EU, 우크라이나에 지원 대출 98억 2,000만 유로 지급",
+      "summary": "유럽연합 집행위원회가 기존 900억 유로 우크라이나 지원 대출 가운데 98억 2,000만 유로를 22일 지급했다. 신규 대출 승인이 아니라 기존 지원의 분할 집행입니다.",
+      "source": "EU 집행위원회",
+      "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en",
+      "detail": [
+        "이번 지급액은 국방 지원 83억 7,000만 유로와 국가 재정·공공서비스 지원 14억 5,000만 유로로 나뉜다.",
+        "신규로 승인한 별도 기금이 아니라 기존 대출의 분할 집행이다. 이번 지급으로 2026년 배정액 450억 유로 대부분이 집행됐다고 집행위는 밝혔다."
+      ],
+      "detailSources": [
+        {
+          "name": "Reuters",
+          "url": "https://malaysia.news.yahoo.com/eu-transfers-nearly-10-billion-111919383.html"
+        }
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "스페인 복스, 페이호 총리 인준 지지 확인",
+      "summary": "스페인 극우 정당 복스가 보수 국민당(PP) 알베르토 누녜스 페이호 대표를 총리로 선출하는 데 찬성하겠다고 밝혔다. 두 당의 의석을 합하면 과반이지만, 복스의 연정 참여 여부는 미정입니다.",
+      "source": "Reuters",
+      "url": "https://kelo.com/2026/12/22/spains-far-right-vox-to-back-feijoo-as-pm-yet-to-decide-on-coalition/",
+      "detail": [
+        "11월 총선에서 국민당은 134석, 복스는 52석을 얻어 두 당을 합하면 하원 350석의 과반인 186석이다.",
+        "복스는 연립정부에 직접 들어갈지 의회에서 외부 지원만 할지는 정하지 않았다. 인준 표결은 1월로 예상되며, 이번 발언 자체가 총리 선출은 아니다."
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "다이하쓰, 660cc 경차용 풀하이브리드 공개",
+      "summary": "다이하쓰가 2세대 e-SMART 하이브리드의 경차 적용 기술을 공개했다. 첫 탑재 모델은 2027년 봄 무렵 출시할 계획이다.",
+      "source": "Daihatsu",
+      "url": "https://www.daihatsu.com/news/2026/jdece20000000075-att/20261222-2.pdf",
+      "detail": [
+        "660cc 엔진은 발전에만 쓰고, 바퀴는 전기모터가 구동한다. 엔진과 발전기를 같은 축에 연결하고 전력제어장치를 통합해 1세대 대비 트랜스액슬 길이를 71mm 줄이고 무게를 19kg 덜었다.",
+        "기존 자사 가솔린차 대비 20~30% 연비 개선은 다이하쓰의 WLTC 모드 내부 측정·시뮬레이션 결과다. 양산차 차명·가격·공인 연비는 이번 발표에서 공개하지 않았다."
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "영국 3분기 성장률 0.6%로 하향, 1인당 실질 가처분소득 정체",
+      "summary": "영국 통계청이 3분기 실질 GDP의 전분기 대비 증가율을 0.7%에서 0.6%로 수정했다. 1인당 실질 가처분소득은 전분기와 같았습니다.",
+      "source": "영국 통계청",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+      "detail": [
+        "3분기 성장률은 첫 추계보다 0.1%포인트 낮아졌지만, 이번 발표에서 그대로 유지된 2분기 0.5%보다는 높다.",
+        "3분기 1인당 실질 GDP는 0.5% 늘었지만 1인당 실질 가처분소득은 전분기와 같았다. 통계청은 물가 상승 등이 명목 소득 증가분을 상쇄했다고 설명했다."
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "로이터 “인텔, 중국 빅테크 AI 칩 구매 의사 확보”",
+      "summary": "로이터가 복수의 관계자를 인용해 인텔이 중국 고객의 차세대 AI 가속기 구매 의사를 확보했다고 보도했다. 인텔은 고객 명단을 확인하지 않았다.",
+      "source": "Reuters",
+      "url": "https://ca.marketscreener.com/news/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-ce7850d3df88f220",
+      "detail": [
+        "보도에 등장한 제품은 ‘크레센트 아일랜드’다. 한 관계자는 바이트댄스·알리바바·텐센트 등을 포함해 200만 개 이상의 구매 의사가 있다고 전했으나, 이를 확정 수주나 매출로 볼 수는 없다.",
+        "인텔은 미공개 고객을 언급하지 않았고 관련 법규를 준수한다고 답했다. 로이터는 새 수출규제가 해당 칩에 어떤 영향을 줄지는 아직 분명하지 않다고 전했다."
+      ]
+    },
+    {
+      "category": "보건",
+      "title": "미 FDA, 다발골수종 세포치료제 젠드디미아 가속 승인",
+      "summary": "미국 식품의약국(FDA)이 기존 치료를 세 차례 이상 받은 재발·불응성 다발골수종 성인 환자에 쓸 CAR-T 치료제 젠드디미아를 가속 승인했다.",
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+      "detail": [
+        "다발골수종 세포에 나타나는 BCMA를 표적으로 환자 자신의 면역세포를 활용하는 1회 주입 치료다. 승인 대상에 해당하려면 앞서 받은 치료에 세 가지 지정 약물 계열이 포함되어야 한다.",
+        "이번 결정은 임상시험의 반응률 등을 근거로 한 가속 승인이다. 승인을 유지하려면 후속 임상시험에서 환자에게 실제 임상적 이득이 있는지 확인해야 한다."
+      ],
+      "detailSources": [
+        {
+          "name": "FDA 승인 문서",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://new.streetinsider.com/Reuters/Gilead%2Bshares%2Bgain%2Bas%2BFDA%2Bapproves%2BCAR-T%2Btherapy%2Bfor%2Bblood%2Bcancer/27504626.html"
+        }
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "란치아, 신형 감마 1월 유럽 출시·375마력 HF 전시 예고",
+      "summary": "란치아가 신형 감마의 1월 유럽 출시와 브뤼셀 모터쇼 전시 계획을 발표했습니다. 전시차에는 모터 두 개를 쓰는 375마력 전기 사륜구동 HF 인테그랄레도 포함됩니다.",
+      "source": "Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/lancia/press/lancia-at-the-2027-brussels-motor-show-italian-elegance-design-and-120-years-of-history",
+      "detail": [
+        "이탈리아 멜피에서 생산하는 5도어 감마는 하이브리드와 순수 전기차로 나뉜다. 모터쇼에는 전기모터 두 개로 네 바퀴를 구동하는 375마력 감마 HF 인테그랄레도 전시한다.",
+        "브뤼셀 모터쇼는 2027년 1월 8~17일 열린다. 기본 감마의 유럽 출시 예고와 달리, 고성능 HF의 국가별 판매 일정이나 가격은 이 발표에서 공개하지 않았다."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lancia_Gamma_HF_Integrale_2026.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancia_Gamma_HF_Integrale_2026.jpg",
+        "credit": "Gammissima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "파리 모터쇼에 전시된 란치아 감마 HF 인테그랄레",
+        "caption": "자료사진: 2026년 10월 파리 모터쇼의 란치아 감마 HF 인테그랄레 EV."
+      }
+    },
+    {
+      "category": "테크",
+      "title": "이스라엘, 네비우스와 6년간 AI 연산 인프라 계약",
+      "summary": "이스라엘 정부가 AI 클라우드 업체 네비우스와 약 26억 셰켈 규모의 6년 계약을 체결했다. 대학·공공기관·기업이 이용할 AI 연산 자원을 서비스 형태로 확보하는 계약입니다.",
+      "source": "Reuters",
+      "url": "https://new.streetinsider.com/Reuters/Israel%2Bsigns%2B%24780%2Bmillion%2Bdeal%2Bwith%2BNebius%2Bfor%2BAI%2Bcomputing%2Bpower/27504421.html",
+      "detail": [
+        "정부는 칩을 직접 구입하고 시설을 건설하는 대신 연산 서비스를 확보해 대학과 공공 부문, 산업계에 제공하겠다고 설명했다.",
+        "이스라엘 정부 발표에 따르면 첫 엔비디아 GPU 연산 자원은 2027년 11월부터 이용할 수 있을 전망이다. 이용 개시 시점은 실제 구축과 가동에 달려 있다."
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "호주 중앙은행, 4.85% 동결 근거 담은 12월 의사록 공개",
+      "summary": "호주 중앙은행이 22일 공개한 의사록에서 올해 인상 이후의 금리가 물가를 억제하기에 충분히 긴축적일 가능성이 있다고 판단한 배경을 밝혔다. 이번 발표는 4.85% 동결을 결정한 기존 회의의 기록입니다.",
+      "source": "호주 중앙은행",
+      "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+      "detail": [
+        "이번에 공개된 것은 12월 7~8일 회의 기록이다. 당시 이사회는 기존 인상 효과가 아직 모두 반영되지 않았다며 기준금리 목표를 4.85%로 유지했다.",
+        "의사록은 물가가 예상보다 오래 높게 유지될 위험과 수요가 예상보다 크게 둔화할 위험을 모두 언급했다. 22일에 새 금리를 결정한 것은 아니다."
+      ]
+    }
+  ]
+}
