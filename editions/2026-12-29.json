@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-29",
+  "from": "2026-12-28",
+  "to": "2026-12-28",
+  "domestic": [
+    {
+      "category": "경제·증시",
+      "title": "코스피 2.05% 하락, 원·달러 1335.8원",
+      "summary": "28일 코스피는 5139.09로 2.05% 하락했습니다. 미중 반도체 통상 갈등 우려와 연말 수급이 영향을 미쳤고 원·달러 환율은 오후 3시 30분 기준 1335.8원이었습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228119651008",
+      "detail": [
+        "삼성전자와 SK하이닉스는 각각 2.72%, 3.74% 내렸습니다. 운송장비·부품 등 다른 주요 업종도 하락한 가운데 제약 업종은 상승했습니다.",
+        "코스닥은 737.70으로 0.06% 상승했습니다. 결산배당 관련 수급이 집중되는 연말에는 시장 전체와 개별 업종의 흐름을 구분해서 살펴볼 필요가 있습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스 환율 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261228125600002"
+        }
+      ]
+    },
+    {
+      "category": "경제·통계",
+      "title": "경제총조사: 사업체 638만개, 제조·음식점 감소",
+      "summary": "국가데이터처의 2025년 경제총조사 잠정 결과에서 전체 사업체 수는 638만개로 2020년보다 5.8% 증가했습니다. 반면 제조업과 숙박·음식점업 등의 사업체는 감소했습니다.",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261228000410",
+      "detail": [
+        "정보통신업 사업체는 36.4%, 전문·과학·기술업은 21.4% 증가했습니다. 전체 종사자 수는 약 2589만명으로 5년 전보다 4.3% 늘었으나 건설업과 제조업 종사자는 감소했습니다.",
+        "신규 사업체 증가분은 주로 종사자 1~4명 규모에 집중됐습니다. 이번 수치는 5년 간격의 잠정 조사이며 확정 결과는 내년 6월 말부터 순차 공개됩니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228066400002"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925262"
+        }
+      ]
+    },
+    {
+      "category": "자동차·안전",
+      "title": "현대차그룹, 미국 IIHS 연간 안전 평가 18개 차종 수상",
+      "summary": "현대차그룹이 28일 발표한 연간 집계에서 미국 IIHS 톱 세이프티 어워즈 18개 차종 중 17개가 최고 등급 TSP+를 받았습니다. 일부 모델은 특정 생산 시점 이후 차량에 한정됩니다.",
+      "source": "현대차그룹 뉴스룸",
+      "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-iihs-top-safety-pick-awards-most-wins",
+      "detail": [
+        "아이오닉 9과 EV9을 비롯해 투싼·쏘렌토·GV70 등이 TSP+를 받았습니다. 텔루라이드는 2026년 6월 이후, G80은 2025년 6월 이후 생산분에 해당하며 아반떼는 TSP 등급입니다.",
+        "IIHS는 올해 차대차 전방충돌 방지 평가 등 사고 예방 능력을 더 엄격히 반영했습니다. 미국 판매 사양 평가이므로 국내 판매 차량의 트림과 연식에 동일한 등급이 적용된다고 단정할 수는 없습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "IIHS 2026 평가 기준",
+          "url": "https://www.iihs.org/news/detail/iihs-pushes-improvements-in-crash-avoidance-with-2026-awards"
+        },
+        {
+          "name": "IIHS 아이오닉 9",
+          "url": "https://www.iihs.org/ratings/vehicle/hyundai/ioniq-9/2026"
+        },
+        {
+          "name": "IIHS 기아 수상 차종",
+          "url": "https://www.iihs.org/ratings/top-safety-picks/2026/all/kia"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/26_Hyundai_Ioniq_9_SE.jpg/960px-26_Hyundai_Ioniq_9_SE.jpg",
+        "alt": "미국 전시장의 현대 아이오닉 9 SE",
+        "caption": "미국 애리조나주의 2026년형 현대 아이오닉 9 SE(자료 사진, 실제 시험 차량 아님)",
+        "credit": "HJUdall",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_Hyundai_Ioniq_9_SE.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "category": "테크·금융",
+      "title": "금융권 양자내성암호 전환 본격 준비",
+      "summary": "금융위원회는 28일 간담회를 열어 인터넷뱅킹·카드결제 등 주요 금융 인프라에 양자내성암호(PQC)를 단계적으로 적용할 방안을 논의했습니다.",
+      "source": "금융위원회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795622",
+      "detail": [
+        "PQC는 양자컴퓨터의 발전에 대비해 설계된 암호 기술입니다. 금융당국은 분야별 중요도와 시스템 특성을 고려한 전환 일정, 비상 대응계획 마련을 추진합니다.",
+        "내년 1월 민관 협의체 출범을 계획하고 있으며, 공통 인증과 기관 간 통신 규격을 조정할 방침입니다. 현재 인터넷뱅킹 시스템이 이미 새 암호로 전환됐다는 발표는 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228107600002"
+        }
+      ]
+    },
+    {
+      "category": "경제·세제",
+      "title": "주가 누르기 방지 상속·증여세 시행령 TF 출범",
+      "summary": "재정경제부는 28일 저평가 상장주식의 세금 회피 방지를 위한 시행령 TF 첫 회의를 열었습니다. 배당·자사주 소각 등 실질적 기업가치 제고 노력의 판정 기준을 마련합니다.",
+      "source": "재정경제부",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978847",
+      "detail": [
+        "2028년부터 적용 예정인 개정법은 PBR 0.8배 미만 상장주식 등 법령상 요건에 해당하는 최대주주의 주식에 보충적 평가 방식을 적용하도록 합니다. 다만 조세회피 목적이 없다는 입증 및 적용 제외 조건이 있습니다.",
+        "이번 회의에서는 모회사뿐 아니라 자회사·손자회사에 대한 적용, 반증 요건과 물납 가능성도 논의했습니다. 세부 시행령 기준과 최종 물납 방식은 아직 확정되지 않았습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20261228_0003925440"
+        }
+      ]
+    },
+    {
+      "category": "사회·사법",
+      "title": "차기 검찰총장 후보 4명 압축",
+      "summary": "검찰총장 후보추천위원회가 28일 이정현·박철우·성창익·여운국 등 4명을 추천했습니다. 공소청의 첫 수장으로 검사 출신뿐 아니라 판사 출신도 후보에 포함됐습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228148351004",
+      "detail": [
+        "이정현은 검찰총장 직무대행, 박철우는 서울중앙지방공소청장입니다. 성창익과 여운국은 판사 경력이 있는 변호사입니다. 검사 경력이 없는 후보가 추천된 것은 이번이 처음입니다.",
+        "법무부 장관이 후보 1명을 대통령에게 제청하고 대통령 지명 뒤 국회 인사청문회 등의 절차를 밟게 됩니다. 이번 추천만으로 임명이 결정된 것은 아닙니다."
+      ],
+      "detailSources": [
+        {
+          "name": "뉴스1",
+          "url": "https://www.news1.kr/society/court-prosecution/6400690"
+        }
+      ]
+    },
+    {
+      "category": "경제·산업",
+      "title": "중소조선사 선수금환급보증 1조원 이상 확대 추진",
+      "summary": "산업통상부는 28일 조선·해운 상생발전 협의회에서 내년 중소조선사에 대한 선수금환급보증(RG) 규모를 1조원 이상으로 확대할 계획을 발표했습니다.",
+      "source": "산업통상부",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978858",
+      "detail": [
+        "RG는 조선소가 계약을 이행하지 못할 때 선박 발주자가 낸 선수금을 돌려받도록 금융기관이 보증하는 장치입니다. 보증 여력이 부족하면 수주 기회를 확보하기 어렵습니다.",
+        "정부는 금융위와 함께 보증 발급 확대 방안을 마련하고 운영자금 대출 이자 지원 및 기술·인력 지원을 추진합니다. 영암·거제 실증센터를 통한 제조 AX 기술 확산도 계획입니다."
+      ]
+    },
+    {
+      "category": "테크·통신",
+      "title": "KT, 업무용과 개인용 앱 통신망 분리 서비스 도입",
+      "summary": "KT가 28일 스마트폰 한 대에서 업무용 앱과 개인용 앱의 접속망을 나눌 수 있는 기업용 5G 앱슬라이싱을 도입했습니다. 현재 갤럭시 스마트폰 30종을 지원합니다.",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261228000036",
+      "detail": [
+        "5G 단독모드(SA)를 기반으로 업무 앱은 기업 전용망, 뉴스·영상 등 개인 앱은 일반 인터넷망을 이용하도록 구분합니다. 두 대의 단말기를 휴대하지 않고도 업무 환경을 분리하는 것이 목적입니다.",
+        "단말 관리, 지정 사이트 차단, 위치에 따른 서비스 제한 등 기업 관리 기능도 별도로 제공됩니다. 실제 적용 가능 여부는 지원 단말과 기업용 서비스 구성에 따라 달라집니다."
+      ],
+      "detailSources": [
+        {
+          "name": "뉴스1",
+          "url": "https://www.news1.kr/it-science/cc-newmedia/6399782"
+        }
+      ]
+    },
+    {
+      "category": "사회·교육",
+      "title": "2028~2037년 국가교육발전계획 시안 발표",
+      "summary": "국가교육위원회는 28일 기초학력과 AI 교육, 교원활동 보호 등을 포함한 10년 교육발전계획 시안을 공개했습니다. 대학입학제도 개편안은 이번 시안에서 제외됐습니다.",
+      "source": "한겨레",
+      "url": "https://www.hani.co.kr/arti/society/schooling/1294033.html",
+      "detail": [
+        "영유아부터 고등·평생교육까지 7개 영역에 70개 과제를 제시했습니다. 학교 평가에서는 서술·논술형 평가를 확대하고 성취 수준 중심 평가를 정착시키는 방향이 담겼습니다.",
+        "수능 평가 방식과 대학입시 개편은 추가 숙의를 거쳐 내년 3월 최종안 발표 때 제시할 계획입니다. 시안은 확정 정책이나 수능 절대평가 시행 결정을 의미하지 않습니다."
+      ]
+    },
+    {
+      "category": "생활·소비자",
+      "title": "대형행사 숙박 예약 부당취소, 2배 배상 기준 확정",
+      "summary": "공정위가 28일 소비자분쟁해결기준 개정안을 확정했습니다. 31일부터 일정 요건을 충족하는 대형행사 지역에서 숙박업체가 정당한 이유 없이 예약을 취소하면 계약금 환급과 총요금의 200% 배상이 권고됩니다.",
+      "source": "공정거래위원회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795524",
+      "detail": [
+        "행사계획 발표 이후 사업자가 계약을 해제하는 경우에 적용되며, 영업이 불가능하거나 동급 이상 대체 숙박을 제공하는 등 정당한 사유가 있으면 구분됩니다. 별도 합의가 없는 때 활용되는 분쟁 합의·권고 기준입니다.",
+        "고속철도가 2시간 이상 지연되는 경우 운임 전액 배상 기준과 장기 물품대여서비스의 부품 단종 시 구제 기준도 개정됩니다. 요가·필라테스도 체육시설업 분쟁해결기준 적용 대상에 포함됩니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228037000002"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "category": "국제",
+      "title": "미국과 쿠바 관계 악화, 쿠바 정부 외교 관계 단절 발표",
+      "summary": "미국 정부의 대쿠바 군사행동 발표에 쿠바 정부는 남은 외교 관계를 끊고 미국 외교 인력의 철수를 요구했습니다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1",
+      "detail": [
+        "트럼프 대통령은 국가 안보를 이유로 들었지만 쿠바 정부는 미국 측 주장을 부인하고 국제법 위반이라고 반발했다. 양측의 주장 가운데 독립적으로 확인되지 않은 내용이 있다.",
+        "미국과 쿠바는 기존 경제제재를 비롯한 여러 사안에서 갈등을 빚어왔다. 이번 사태는 외교적 대립이 직접적인 군사적 충돌로 이어진 중대한 변화다."
+      ],
+      "detailSources": [
+        {
+          "name": "AP 별도 보도",
+          "url": "https://www.local10.com/news/world/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+        }
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "트럼프, AI 반도체 수출통제 법안 서명 않되 법률 성립 막지 않기로",
+      "summary": "트럼프 미국 대통령이 한국시간 28일 대중 반도체 수출통제 강화 법안에 서명하지 않되 거부권도 행사하지 않겠다는 입장을 밝혔습니다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+      "detail": [
+        "미 의회가 이미 통과시킨 법안에 대해 서명하겠다는 앞선 입장을 바꿨다. 법안은 고성능 AI 칩의 수출 관리와 반도체 제조 장비 수출 규제 등 여러 조치를 포함한다.",
+        "AP는 거부권을 행사하지 않는다면 내년 1월 1일 법률이 성립할 것으로 보도했다. 28일 시점에 서명이나 법률 성립이 완료됐다는 의미는 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.taiwannews.com.tw/news/6493567"
+        }
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "미국 11월 상품무역 적자 1,627억 달러로 확대",
+      "summary": "미국 인구조사국이 28일 발표한 11월 상품무역 속보치에서 적자가 전월보다 130억 달러 늘어 1627억 달러를 기록했습니다.",
+      "source": "미국 인구조사국",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf#page=1",
+      "detail": [
+        "수출은 2,109억 달러로 전월보다 66억 달러 감소했고 수입은 3,736억 달러로 65억 달러 증가했다. 적자는 10월 1,497억 달러에서 11월 1,627억 달러로 8.7% 확대됐다.",
+        "자본재 수입 증가와 상품 수출 감소가 함께 영향을 미쳤다. 이 수치는 계절조정된 상품무역 속보치이며 서비스 무역을 포함한 최종 무역수지는 아니다."
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "중국, 총 81개 조문 담은 AI 기본법 초안 첫 심의",
+      "summary": "중국 전국인민대표대회 상무위원회가 28일 포괄적 AI법 초안의 첫 심의에 들어갔습니다. AI 유형별로 다른 규제 체계를 마련하는 내용입니다.",
+      "source": "신화통신",
+      "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "detail": [
+        "초안은 총 6장 81개 조문으로 AI 개발·관리·국제 협력 등을 규정하고, AI의 수준과 유형에 따른 차등 규제 체계를 제시했다.",
+        "안전 의무를 이행하지 않아 위험 또는 심각한 결과를 발생시키는 행위에 대한 법적 책임도 규정한다. 이번 단계는 처음 심의하는 과정으로 법률이 통과하거나 시행된 것은 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "중국 디지털 건설 공식 사이트",
+          "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm"
+        }
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "체리, 신형 아리조 7 출시…1.5 터보·6단 습식 DCT",
+      "summary": "중국 체리자동차가 28일 신형 아리조 7 세단을 정식 출시했습니다. 115kW의 1.5L 터보 가솔린 엔진과 6단 듀얼클러치 변속기를 조합했습니다.",
+      "source": "체리자동차",
+      "url": "https://www.chery.cn/vehicles/arrizo7",
+      "detail": [
+        "1.5L 터보 가솔린 엔진은 최고출력 115kW, 최대토크 235Nm다. 6단 습식 듀얼클러치 변속기와 결합하며 차체 휠베이스는 2,770mm다.",
+        "세 가지 트림의 중국 권장가격은 7만 3,900~8만 9,900위안, 별도 출시 혜택가는 6만 9,900~8만 5,900위안이다. 앞선 사전예약과 달리 이번 출시에서는 입문 트림도 추가됐다. 공식 출시 혜택은 2027년 1월 31일까지로 안내됐으며 한국 판매 여부는 확인되지 않았습니다."
+      ],
+      "detailSources": [
+        {
+          "name": "시나 자동차",
+          "url": "https://auto.sina.com.cn/newcar/2026-12-28/detail-inkfcpni6694574.shtml"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/765.htm"
+        }
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "세르비아 대선 잠정 개표, 학생진영 후보 84%대 득표",
+      "summary": "28일 공개된 세르비아 대선 잠정 집계에서 학생운동 진영 라도미르 사이치치 후보가 약 84.7%를 얻었습니다. 최종 공식 확정 절차는 남아 있습니다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/99d4d34c95b6f22140acd264265b77ca",
+      "detail": [
+        "선관위 집계를 전한 AP에 따르면 개표가 거의 끝난 가운데 사이치치가 큰 격차로 앞섰고 사회당 이비차 다치치 후보는 약 8.5%를 기록했다.",
+        "앞선 10월 총선에 이어 학생운동 진영이 큰 승리를 거둘 것으로 나타났다. 전 여당이 이번 대선을 보이콧했으며 투표율은 약 33%로 낮았다. 최종 공식 확정 절차는 남아 있다."
+      ],
+      "detailSources": [
+        {
+          "name": "N1 현지 방송",
+          "url": "https://n1info.rs/english/news/rik-says-saicic-wins-presidential-election/"
+        }
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "일본은행, 12월 금리 회의 주요 의견 공개",
+      "summary": "일본은행이 28일 12월 금융정책회의의 의견 요약을 공개했습니다. 엔화 약세가 물가와 향후 통화정책에 미칠 영향이 주요 논의 사항이었습니다.",
+      "source": "일본은행",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "detail": [
+        "공개된 의견에는 엔화 가치 하락이 국내 물가에 미치는 영향을 면밀히 살펴야 한다는 내용이 담겼다. 일본은행은 환율 자체를 목표로 통화정책을 운용하지 않는다는 점과 환율이 물가에 영향을 준다는 점을 구분했다.",
+        "당시 회의에서는 기준금리를 1.5%로 인상했다. 이번 발표는 그 결정의 배경과 여러 위원의 견해를 담은 자료이며 28일 금리를 추가 인상한 것이 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222"
+        }
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "말레이시아 국왕, 기존 정부 유지 및 소폭 개각 동의",
+      "summary": "말레이시아 왕궁은 28일 국왕과 안와르 이브라힘 총리 회동 후 의회 해산 전까지 현 정부를 유지하고 소폭 개각을 진행할 것이라고 밝혔습니다.",
+      "source": "Reuters",
+      "url": "https://www.streetinsider.com/Reuters/Malaysia%27s%2Bking%2Bsays%2Bministers%2Bto%2Bresume%2Bduties%2C%2Bgovernment%2Bto%2Bstay%2Buntil%2Bparliament%2Bdissolved/27514963.html",
+      "detail": [
+        "연립정부를 구성하던 국민전선(BN)이 앞서 총리에 대한 지지를 철회하면서 조기 총선 가능성이 제기됐으나, 국왕의 중재 이후 해당 진영 장관들이 직무를 유지하기로 했다.",
+        "국왕은 총리가 제안한 소폭 개각에도 동의했다. 정부 유지 발표와 별개로 연립정당들의 향후 관계와 선거 일정의 불확실성이 완전히 해소된 것은 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "Malay Mail",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/king-status-quo-stays-for-federal-govt-until-pm-advises-on-dissolving-parliament-minor-cabinet-reshuffle-agreed/248730"
+        }
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "이탈리아 프리즈미안, TKH 광섬유 사업 2억 2,500만 유로에 인수 합의",
+      "summary": "이탈리아 프리즈미안이 28일 네덜란드 TKH 그룹의 광섬유 사업을 2억2500만 유로 기업가치 기준으로 인수하는 계약을 발표했습니다. 통신·데이터센터 인프라 수요 대응이 목적입니다.",
+      "source": "TKH Group",
+      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "detail": [
+        "인수 대상 TKF Telecom은 중국 난징에서 단일모드 광섬유를, 폴란드 라비치에서 광케이블을 생산한다. 유럽 여러 국가에서 판매망도 운영한다.",
+        "기업가치는 2억 2,500만 유로 기준이며 현금으로 거래하기로 했다. 프리즈미안은 통신망·데이터센터 등 디지털 인프라 수요에 대응하기 위한 공급 역량 확충이라고 설명했다. 거래 완료 발표와는 다르다."
+      ],
+      "detailSources": [
+        {
+          "name": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/prysmian-acquire-tkh-groups-optical-fibre-business-240-million"
+        }
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "방글라데시 전 총리 하시나, 인도에서 귀국 시도했으나 입국 불발",
+      "summary": "셰이크 하시나 전 방글라데시 총리가 28일 인도에서 귀국하려 했지만 입국이 불발됐습니다. 송환과 사법처리를 둘러싼 양국 간 갈등이 이어지고 있습니다.",
+      "source": "Reuters·AFP",
+      "url": "https://www.dawn.com/news/2054337/ousted-prime-minister-hasina-says-denied-entry-into-bangladesh",
+      "detail": [
+        "하시나는 2024년 반정부 시위로 권좌에서 물러난 뒤 인도에 머물러왔다. 이후 궐석 재판에서 사형을 선고받았으며 판결에 반발해왔다.",
+        "방글라데시 정부는 정식 송환 절차를 통해 돌아와야 한다는 입장이다. 양국 간 송환과 사법 처리 문제는 합의되지 않았으며 이번 귀국 시도는 무산됐다."
+      ],
+      "detailSources": [
+        {
+          "name": "Anadolu",
+          "url": "https://www.aa.com.tr/en/asia-pacific/sheikh-hasina-denied-entry-into-bangladesh-at-border-with-india-security-sources/4173016"
+        }
+      ]
+    }
+  ]
+}
