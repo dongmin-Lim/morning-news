@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-31",
+  "from": "2026-12-30",
+  "to": "2026-12-30",
+  "domestic": [
+    {
+      "category": "테크·금융",
+      "title": "네이버파이낸셜·두나무 결합 불허",
+      "summary": "공정위가 네이버파이낸셜의 두나무 인수를 금지했다. 간편결제·검색·가상자산 거래와 미래 원화 스테이블코인 시장에서 경쟁이 위축될 수 있다는 판단이다.",
+      "source": "공정거래위원회",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156796088",
+      "detail": [
+        "네이버파이낸셜이 포괄적 주식교환으로 두나무 주식 전부를 취득하는 구조였다. 공정위는 양사의 사업을 여덟 개 관련 시장으로 구분해 거래의 영향을 분석했다.",
+        "양사는 유감을 밝히고 후속 대응을 검토하겠다고 했다. 구체적인 불복 절차나 새로운 거래 구조는 확정되지 않았다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230097000017"
+        }
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "민관 9조원 이상 투입, 프론티어 AI 추진",
+      "summary": "정부가 2027년 7월 민관 합작 AI 기업 출범을 목표로 최첨단 AI 개발 계획을 발표했다. 장기적으로 매개변수 10조개 규모 모델에 도전한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261230140500017",
+      "detail": [
+        "기존 독자 AI 파운데이션 모델 사업은 산업 현장과 공공 활용에 집중하도록 개편하고, 새 사업은 최고 수준 성능 확보에 집중할 계획이다.",
+        "같은 회의에서 정부는 내년 B200 환산 GPU 3만3000장 배분 계획도 의결했다. 개발 목표와 투자 계획이지 모델 성능 달성이 확인된 것은 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "과학기술정보통신부",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053"
+        }
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "현대차·기아, 미국 엔진 결함 관련 8000만달러 합의",
+      "summary": "미국 50개 주와 워싱턴DC의 법무장관들이 현대차·기아와 엔진 화재 위험 관련 합의를 발표했다. 대상 미국 판매 차량에는 점검·필요시 엔진 교체 등 구제 절차가 마련된다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/c518e8dce3fd6d740a19d710640e4562",
+      "detail": [
+        "2019년 시작된 조사에서는 일부 4기통 GDI·MPI 엔진의 고장 및 화재 위험과 기존 리콜 대응이 쟁점이었다. 2015~2021년 관련 리콜은 미국에서 250만대 이상을 대상으로 했다.",
+        "이번 합의는 기존 리콜과 집단소송 프로그램을 보완한다. 개별 차량의 적용 여부는 미국 리콜 조회 및 제조사 안내가 필요하며 국내 차량에 자동 적용되는 조치는 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "코네티컷주 법무장관",
+          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/multistate-settlement-with-hyundai-and-kia-for-engine-fire-hazard"
+        }
+      ]
+    },
+    {
+      "category": "자동차·배터리",
+      "title": "삼성SDI, 스텔란티스 합작사 지분 49% 인수 결정",
+      "summary": "삼성SDI가 미국 스타플러스에너지 잔여 지분을 약 1조821억원에 인수하기로 했다. 당국 승인 후 단독 운영 체제로 전환해 EV와 ESS 수요 변화에 대응할 계획이다.",
+      "source": "삼성SDI",
+      "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5181.html",
+      "detail": [
+        "스타플러스에너지는 2022년 인디애나주 코코모에 설립된 배터리 합작사다. 현재 일부 전기차용 생산라인을 에너지저장장치(ESS)용으로 전환해 운영 중이며 LFP 배터리 양산도 시작했다.",
+        "현 지분율은 51%로 거래 종결 이후 100%가 된다. 미국 에너지부 승인 등 조건이 남아 있으므로 독자 운영 전환이 완료된 상태는 아니다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451965"
+        }
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "코스피 5177.80으로 2026년 마감",
+      "summary": "올해 마지막 거래일 코스피는 1.16% 하락했지만 연간으로는 22.9% 상승했다. 코스닥은 2.27% 오른 779.11, 원·달러 환율은 오후 3시30분 기준 1333원이다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230133751008",
+      "detail": [
+        "미국 기술주 약세에 삼성전자와 SK하이닉스는 각각 2.76%, 2.85% 하락했다. 반면 일부 이차전지·제약주가 상승하면서 코스닥은 다른 흐름을 나타냈다.",
+        "올해 코스피 시장에서 외국인 순매도는 약 232조원으로 집계됐다. 주식시장 정규장 종가와 환율 주간 거래 기준가는 별도로 봐야 한다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스 환율",
+          "url": "https://www.yna.co.kr/view/AKR20261230139800002"
+        }
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "11월 생산 0.6% 반등, 소비·투자는 감소",
+      "summary": "국가데이터처의 11월 산업활동동향에서 전산업 생산은 전월 대비 0.6% 늘었지만 소매판매는 1.8%, 설비투자는 1.3% 줄었다. 내수 회복이 여전히 불균형하다.",
+      "source": "국가데이터처",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795911",
+      "detail": [
+        "서비스업 생산은 전월보다 1.0% 늘었으나 광공업은 0.2% 감소했다. 반도체와 자동차 생산이 줄어 제조업이 약세를 보였다.",
+        "건설기성은 4.3% 증가했다. 생산 반등에도 상품 소비와 설비투자가 두 달 연속 감소한 점은 경기 회복 여부를 가늠할 변수다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451796"
+        }
+      ]
+    },
+    {
+      "category": "부동산",
+      "title": "태릉CC 6800가구·든든전세 확대",
+      "summary": "국토부가 태릉CC 2029년 9월 착공 목표와 내년 든든전세주택 4500가구 공급 계획을 발표했다. 수도권 공적임대 입주자 최대 4만4000가구를 조기 모집할 방침이다.",
+      "source": "국토교통부",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156796052",
+      "detail": [
+        "태릉CC는 왕릉 경관을 고려해 저밀도 개발을 추진하고, 서울 도심 복합지구 11곳은 사업시행자를 선정했다. 목표 착공 시점은 실제 입주 시점과 다르다.",
+        "30일부터 서울·경기·인천·부산 HUG 든든전세 900가구 입주자를 모집하며, 전국 준공 후 미분양 최대 3000가구 매입 공고도 추진한다."
+      ],
+      "detailSources": [
+        {
+          "name": "정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979025"
+        }
+      ]
+    },
+    {
+      "category": "정치·사법",
+      "title": "초대 공소청장 후보에 이정현 지명",
+      "summary": "이재명 대통령이 검찰총장 직무대행 이정현 공소청 차장을 후보자로 지명했다. 검찰청 대체 기관인 공소청의 첫 정식 수장 인선으로, 임명 절차가 남아 있다.",
+      "source": "한겨레",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1294334.html",
+      "detail": [
+        "후보추천위원회가 28일 추천한 네 사람 가운데 이정현 차장이 최종 지명됐다. 전임 총장 퇴임 이후 약 1년 반 동안 총장 자리가 비어 있었다.",
+        "공소청은 새 형사사법체계 아래 공소 제기와 유지 역할을 맡는다. 국회 인사청문회 등 후속 절차를 거쳐야 정식 임명된다."
+      ],
+      "detailSources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230126900001"
+        }
+      ]
+    },
+    {
+      "category": "테크·사회",
+      "title": "공공기관 AI 전화상담 응대 기준 마련",
+      "summary": "정부가 AI 비서의 대리 전화 상담에 관한 긴급 가이드라인을 발표했다. AI임을 밝히지 않거나 반복·장시간 통화로 업무에 부담을 주면 상담사가 종료할 수 있다.",
+      "source": "행정안전부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+      "detail": [
+        "AI를 이용한다는 이유만으로 모든 통화를 거절하는 방식은 아니다. 기관별 업무 특성에 맞춰 개인정보 확인, 대체 상담 수단, 상담 종료 기준을 마련하도록 했다.",
+        "생명과 신체의 안전이 걸린 긴급 신고는 우선 접수하도록 했다. 개발·운영사에는 AI라는 사실을 알리고 종료 요청에 응하며 부적절한 요청을 차단하도록 권고한다."
+      ],
+      "detailSources": [
+        {
+          "name": "정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979038"
+        }
+      ]
+    },
+    {
+      "category": "보건",
+      "title": "66세 이상 의료급여 수급권자 검진 5개 항목 추가",
+      "summary": "복지부는 2027년 1월1일부터 흉부방사선·소변·혈액·혈압·구강검진을 추가한다고 밝혔다. 66세 이상 의료급여 수급권자에게 건강보험 가입자와 동일한 검진 기회를 제공한다.",
+      "source": "보건복지부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795906",
+      "detail": [
+        "기존에는 문진·진찰, 골밀도, 폐기능, 인지기능장애, 생활습관평가, 정신건강, 노인신체기능 등 일곱 항목이 제공됐다. 지역에 따라 별도로 지원하던 검진의 격차를 줄이는 조치다.",
+        "내년 검진 예산에 32억원을 추가 반영했으며 약 10만명의 대상자가 확대된 검진을 받을 것으로 예상된다. 검진기관은 국민건강보험공단 누리집에서 확인할 수 있다."
+      ]
+    }
+  ],
+  "world": [
+    {
+      "category": "국제",
+      "title": "러시아·우크라이나, 포로 각각 350명 실제 교환",
+      "summary": "29일 공개했던 교환 합의에 이어 30일 양측이 벨라루스에서 각각 350명의 포로를 돌려보냈다. 합의 발표에 이어 실제 송환이 이루어진 진전이다.",
+      "source": "AP",
+      "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+      "detail": [
+        "이번 교환은 양측이 각각 700명을 송환하기로 한 계획의 일부다. 앞서 합의 사실만 공개됐던 것과 달리 실제 송환이 이루어졌다.",
+        "연말연시의 두 번째 한시 휴전도 예정돼 있으나 전투로 인해 우크라이나 수도와 여러 지역의 전력·수도 공급에 차질이 발생했다. 교환이 즉각적인 종전을 의미하지는 않는다."
+      ],
+      "detailSources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        }
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "샤오펑 G9L, 노르웨이 첫 고객 인도",
+      "summary": "샤오펑이 노르웨이에서 5.12m급 대형 전기 SUV G9L 첫 고객 인도를 발표했다. 노르웨이 기준 최대 553km 주행거리와 최고 540kW 충전출력을 제시했다.",
+      "source": "XPENG",
+      "url": "https://www.xpeng.com/pressroom/news/xpeng-100000th-overseas-delivery-norway",
+      "detail": [
+        "G9L은 기존 G9 위에 위치하는 새로운 5.12m급 플래그십 SUV다. 노르웨이 출시 당시 공개된 가격은 74만9,900크로네부터이며 6·7인승 구성, 최대 553km 주행거리, 최고 540kW 충전출력을 제시했다.",
+        "첫 고객은 기존 G9를 소유했던 노르웨이 전 국가대표 핸드볼 선수다. 회사는 G9L의 해외 주문이 1만대를 넘었다고 밝혔다. 일부 운전자 보조 기능은 현지 승인과 추후 소프트웨어 업데이트에 따라 이용 가능하다."
+      ],
+      "detailSources": [
+        {
+          "name": "XPENG 노르웨이",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19101292/xpeng-lanserer-nytt-luksus-flaggskip-g9l-setter-fysisk-ki-i-forersetet?lang=no&publisherId=17847332"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/XPeng_G9L_Auto_Zuerich_2026_IMG_8675.jpg/960px-XPeng_G9L_Auto_Zuerich_2026_IMG_8675.jpg",
+        "alt": "취리히 모터쇼에 전시된 샤오펑 G9L",
+        "caption": "2026년 11월 취리히 모터쇼에 전시된 샤오펑 G9L(인도 차량과 세부 사양 차이 가능)",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:XPeng_G9L_Auto_Zuerich_2026_IMG_8675.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 642
+      }
+    },
+    {
+      "category": "테크",
+      "title": "메타, 이탈리아 선거 개인정보 과징금 이의제기 철회",
+      "summary": "이탈리아 개인정보보호기관이 30일 메타의 소송 철회로 2,500만유로 과징금이 확정됐다고 밝혔다. 선거 관련 개인정보 처리 책임을 묻는 사례다.",
+      "source": "이탈리아 개인정보보호기관 Garante",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10343332",
+      "detail": [
+        "사건은 2022년 9월 총선을 앞두고 페이스북과 인스타그램에서 진행한 선거 관련 캠페인에 관한 것이다. 규제기관은 이용자 정보의 사용과 보관에 대해 명확히 알리지 않았고 적절한 법적 근거가 부족했다고 판단했다.",
+        "과징금 결정 자체는 2024년 내려졌으나 이번에 메타가 법적 다툼을 중단하면서 집행 효력이 발생했다. 정치 관련 개인정보의 수집과 처리 과정에 책임을 묻는 사례다."
+      ]
+    },
+    {
+      "category": "자동차",
+      "title": "상하이자동차 IM LS6 NEO 주행거리 연장형 출시일 공개",
+      "summary": "상하이자동차가 IM LS6 NEO 주행거리 연장형 모델의 중국 출시일을 2027년 1월 7일로 발표했다. 전자제어 섀시와 2세대 주행거리 연장 시스템을 적용할 예정이다.",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/684.htm",
+      "detail": [
+        "새 모델 전 트림에는 전자식 제어 섀시와 2세대 주행거리 연장형 시스템을 적용할 예정이다. 내연기관을 발전용으로 이용하는 타입이 추가되며, 기존 신형 LS6의 순수전기 버전은 9월 출시됐다.",
+        "기존 전기형은 800V급 구동 시스템과 27.1인치 중앙 디스플레이 등을 적용했다. 이번 발표에서 연장형 모델의 확정 가격과 세부 배터리 사양은 공개되지 않았으므로 실제 출시 후 확인해야 한다."
+      ],
+      "detailSources": [
+        {
+          "name": "Autohome",
+          "url": "https://www.autohome.com.cn/news/202612/1319281.html"
+        }
+      ]
+    },
+    {
+      "category": "테크",
+      "title": "인도네시아, 엔비디아 칩 국내 데이터센터 사용 강조",
+      "summary": "인도네시아 경제조정부 장관은 30일 자국 데이터센터에서 사용하는 엔비디아 칩은 국내 운영을 위한 것이며 다른 국가로 재수출하지 않는다고 밝혔다.",
+      "source": "Reuters (CNA 게재)",
+      "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
+      "detail": [
+        "미국은 제3국을 거치는 첨단 반도체 유통을 우려하며 이달 초 싱가포르 클라우드 기업 Megaspeed의 인도네시아 법인 등을 수출 통제 명단에 올렸다. 장관의 발언은 이러한 우려에 대응한 것이다.",
+        "인도네시아 정부는 성장하는 AI 데이터센터 산업에 해외 투자를 유치하고 미국의 공급망 협력 구상에도 주목하고 있다. 장관 발언은 정부 입장을 보여주지만 개별 기업의 거래 검증을 대체하지는 않는다."
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "스페인 12월 물가상승률 3.5%로 둔화",
+      "summary": "스페인 통계청이 30일 발표한 12월 소비자물가지수 속보치는 전년 동월보다 3.5% 올라 11월 4.0%보다 낮아졌다.",
+      "source": "스페인 통계청 INE",
+      "url": "https://www.ine.es/dyngs/Prensa/en/adIPC1226.htm?print=1",
+      "detail": [
+        "자동차 연료·윤활유 가격 하락과 패키지여행 가격 상승폭 축소가 물가 둔화에 영향을 주었다. 전월 대비 전체 소비자물가는 0.2% 하락했으나 에너지와 비가공 식품을 제외한 근원물가는 전년 대비 2.6% 상승했다.",
+        "유럽연합 비교 기준인 조화소비자물가지수(HICP) 상승률은 3.4%로 추산됐다. 이번 수치는 속보치이며 최종 데이터는 다음 달 공개된다."
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "레킷, 미국 미숙아 분유 소송 관련 최대 4억2,500만달러 합의",
+      "summary": "레킷이 자회사 미드존슨의 미숙아 영양제품 관련 미국 내 1만5000건 이상 청구를 해결하는 최대 4억2500만달러 규모 합의를 발표했다. 법적 책임을 인정한 것은 아니다.",
+      "source": "Reckitt 공시 (London South East 게재)",
+      "url": "https://www.lse.co.uk/rns/RKT/reckitt-resolves-more-than-80-of-filed-nec-claims-z8q2u69pbopodfz.html",
+      "detail": [
+        "대상은 미숙아용 특수 영양제품이 괴사성 장염과 관련됐다는 주장에 근거한 청구다. 이미 소송이 제기된 청구가 1만600건 이상 포함되며 실제 지급액은 합의 참여율에 따라 줄어들 수 있다.",
+        "회사는 인과관계를 부인하고 있으며 이번 합의가 제품의 원인 제공이나 법적 책임을 인정한 것은 아니다. 미 보건당국 역시 미숙아 분유가 해당 질환을 유발한다는 결정적 증거가 없다는 입장을 밝혀왔다."
+      ],
+      "detailSources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.lse.co.uk/news/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims-r0j2x17p0mbnmsk.html"
+        }
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "유로존 11월 통화 증가율 2.9%로 둔화",
+      "summary": "유럽중앙은행(ECB)이 30일 발표한 11월 광의통화 M3 증가율은 전년 대비 2.9%로 10월 3.6%보다 낮아졌다.",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "detail": [
+        "현금과 요구불예금 등을 포함하는 M1 상승률은 2.4%에서 2.1%로 둔화됐다. 가계 대출 잔액의 조정된 연간 성장률도 3.1%에서 3.0%로 소폭 낮아졌다.",
+        "반면 비금융기업 대출의 연간 증가율은 4.5%에서 4.8%로 높아져 전체 통화량과 기업 금융 흐름이 서로 다르게 나타났다. 이 지표를 금리 인하 또는 인상 결정으로 해석할 수는 없다."
+      ]
+    },
+    {
+      "category": "경제",
+      "title": "헝가리, 2027년 유로 도입 로드맵 마련 추진",
+      "summary": "헝가리 재무장관은 30일 정부와 중앙은행이 2027년에 유로화 도입을 위한 일정을 마련할 계획이라고 밝혔다.",
+      "source": "Reuters (Investing.com 게재)",
+      "url": "https://www.investing.com/news/economy-news/hungarys-government-central-bank-to-set-euro-timetable-in-2027-finance-minister-says-5107138",
+      "detail": [
+        "헝가리는 EU 회원국이지만 자체 통화인 포린트를 사용한다. 새 일정에는 유로 도입 전 단계인 ERM II 환율 메커니즘 참여 시점과 필요한 정책 조치가 담길 전망이다.",
+        "총리는 2030년까지 가입 조건을 충족하겠다고 밝혀왔다. 이번 발표는 그 목표를 위한 검토 계획이며 2030년 유로화 전환이 확정된 것은 아니다."
+      ]
+    },
+    {
+      "category": "국제",
+      "title": "콩고공화국, 야권 인사 2명 사면·석방",
+      "summary": "콩고공화국 대통령이 국가안보 관련 혐의로 각각 징역 20년을 선고받았던 전 대선 후보 2명을 사면했다고 30일 두 사람의 변호인이 밝혔다.",
+      "source": "Reuters (Internazionale 게재)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/congo-republic-s-sassou-pardons-two-former-challengers-accused-of-amassing-weapons",
+      "detail": [
+        "석방된 사람은 장마리 미셸 모코코와 앙드레 오콤비 살리사로, 모두 2016년 대선에서 현 대통령 드니 사수 응게소에게 도전했다. 지지자들은 이들의 재판을 야권 탄압이라고 주장해 왔다.",
+        "변호인은 두 사람 모두 석방됐다고 확인했으나 대통령 사면령 원문은 보도 당시 공개되지 않았다. 콩고민주공화국이 아닌 브라자빌을 수도로 하는 콩고공화국의 사건이다."
+      ]
+    }
+  ]
+}
